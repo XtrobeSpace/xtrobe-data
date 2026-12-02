@@ -568,9 +568,9 @@
           },
           "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
           "wiki_url": "https://en.wikipedia.org/wiki/Earth",
-          "total_attempted_launches": 7679,
+          "total_attempted_launches": 7680,
           "successful_launches": 7121,
-          "failed_launches": 558,
+          "failed_launches": 559,
           "total_attempted_landings": 1395,
           "successful_landings": 1345,
           "failed_landings": 50
@@ -661,7 +661,7 @@
       "abbrev": "Success",
       "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-02T20:27:43Z",
+    "last_updated": "2026-12-02T14:00:00Z",
     "net": "1957-11-03T02:30:00Z",
     "net_precision": null,
     "window_end": "1957-11-03T02:30:00Z",
@@ -1181,7 +1181,7 @@
                   "name": "Non-Human"
                 },
                 "in_space": true,
-                "time_in_space": "P25230DT12H33M22S",
+                "time_in_space": "P25231DT12H31M",
                 "eva_time": "P0D",
                 "age": 3,
                 "date_of_birth": "1954-01-01",
@@ -1205,7 +1205,77 @@
             }
           ],
           "onboard_crew": [],
-          "landing_crew": [],
+          "landing_crew": [
+            {
+              "id": 5320,
+              "role": {
+                "id": 21,
+                "role": "Space Traveller",
+                "priority": 9
+              },
+              "astronaut": {
+                "id": 924,
+                "url": "https://ll.thespacedevs.com/2.3.0/astronauts/924/",
+                "name": "Laika",
+                "status": {
+                  "id": 11,
+                  "name": "Deceased"
+                },
+                "agency": {
+                  "response_mode": "list",
+                  "id": 66,
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/66/",
+                  "name": "Soviet Space Program",
+                  "abbrev": "CCCP",
+                  "type": {
+                    "id": 1,
+                    "name": "Government"
+                  }
+                },
+                "image": {
+                  "id": 2810,
+                  "name": "Laika",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/laika_image_20261102201324.jpeg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/laika_image_thumbnail_20261102201325.jpeg",
+                  "credit": "Музей космонавтики / Главархив Москвы",
+                  "license": {
+                    "id": 30,
+                    "name": "CC BY 4.0",
+                    "priority": 4,
+                    "link": "https://creativecommons.org/licenses/by/4.0/"
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "response_mode": "list",
+                "type": {
+                  "id": 6,
+                  "name": "Non-Human"
+                },
+                "in_space": true,
+                "time_in_space": "P25231DT12H31M",
+                "eva_time": "P0D",
+                "age": 3,
+                "date_of_birth": "1954-01-01",
+                "date_of_death": "1957-11-03",
+                "nationality": [
+                  {
+                    "id": 5,
+                    "name": "Russia",
+                    "alpha_2_code": "RU",
+                    "alpha_3_code": "RUS",
+                    "nationality_name": "Russian",
+                    "nationality_name_composed": "Russo"
+                  }
+                ],
+                "bio": "Laika was a Soviet space dog who was one of the first animals in space and the first to orbit the Earth",
+                "wiki": "https://en.wikipedia.org/wiki/Laika",
+                "last_flight": "1957-11-03T02:30:00Z",
+                "first_flight": "1957-11-03T02:30:00Z",
+                "social_media_links": []
+              }
+            }
+          ],
           "docking_events": []
         }
       ],
@@ -1291,9 +1361,9 @@
           },
           "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
           "wiki_url": "https://en.wikipedia.org/wiki/Earth",
-          "total_attempted_launches": 7679,
+          "total_attempted_launches": 7680,
           "successful_launches": 7121,
-          "failed_launches": 558,
+          "failed_launches": 559,
           "total_attempted_landings": 1395,
           "successful_landings": 1345,
           "failed_landings": 50
@@ -1658,9 +1728,9 @@
           },
           "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
           "wiki_url": "https://en.wikipedia.org/wiki/Earth",
-          "total_attempted_launches": 7679,
+          "total_attempted_launches": 7680,
           "successful_launches": 7121,
-          "failed_launches": 558,
+          "failed_launches": 559,
           "total_attempted_landings": 1395,
           "successful_landings": 1345,
           "failed_landings": 50
