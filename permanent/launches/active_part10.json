@@ -1,5 +1,975 @@
 [
   {
+    "id": "ca3d56b7-2175-48e4-9a6a-2ecc9996d96b",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/ca3d56b7-2175-48e4-9a6a-2ecc9996d96b/?format=json",
+    "name": "New Glenn | Amazon Leo (LN-01)",
+    "response_mode": "detailed",
+    "slug": "new-glenn-amazon-leo-ln-01",
+    "launch_designator": null,
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD",
+      "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+    },
+    "last_updated": "2026-11-20T00:20:09Z",
+    "net": "2027-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 14,
+      "name": "Year",
+      "abbrev": "Y",
+      "description": "The T-0 is expected in the given year."
+    },
+    "window_end": "2027-12-31T00:00:00Z",
+    "window_start": "2027-12-31T00:00:00Z",
+    "image": {
+      "id": 1794,
+      "name": "New Glenn on LC-36",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg",
+      "credit": "Blue Origin",
+      "license": {
+        "id": 1,
+        "name": "Unknown",
+        "priority": 9,
+        "link": null
+      },
+      "single_use": true,
+      "variants": []
+    },
+    "infographic": null,
+    "probability": null,
+    "weather_concerns": null,
+    "failreason": "",
+    "hashtag": null,
+    "launch_service_provider": {
+      "response_mode": "normal",
+      "id": 141,
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
+      "name": "Blue Origin",
+      "abbrev": "BO",
+      "type": {
+        "id": 3,
+        "name": "Commercial"
+      },
+      "featured": true,
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ],
+      "description": "Blue Origin is an American privately funded aerospace manufacturer and spaceflight services company set up by Amazon.com founder Jeff Bezos with its headquarters in Kent, Washington. The company is developing technologies to enable private human access to space with the goal to dramatically lower costs and increase reliability. Blue Origin currently launches its New Shepard sub-orbital vehicle from its West Texas launch site, they are currently constructing a launch pad for their orbital vehicle New Glenn at Cape Canaveral LC-36.",
+      "administrator": "CEO: Dave Limp",
+      "founding_year": 2000,
+      "launchers": "New Shepard | New Glenn",
+      "spacecraft": "",
+      "parent": null,
+      "image": {
+        "id": 5,
+        "name": "[AUTO] Blue Origin - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_image_20190207032427.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184551.jpeg",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "logo": {
+        "id": 116,
+        "name": "[AUTO] Blue Origin - logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_logo_20190207032427.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184921.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "social_logo": {
+        "id": 45,
+        "name": "[AUTO] Blue Origin - social_logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_nation_20240222073724.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184738.jpeg",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "total_launch_count": 41,
+      "consecutive_successful_launches": 0,
+      "successful_launches": 39,
+      "failed_launches": 2,
+      "pending_launches": 31,
+      "consecutive_successful_landings": 12,
+      "successful_landings": 38,
+      "failed_landings": 3,
+      "attempted_landings": 41,
+      "successful_landings_spacecraft": 38,
+      "failed_landings_spacecraft": 0,
+      "attempted_landings_spacecraft": 38,
+      "successful_landings_payload": 0,
+      "failed_landings_payload": 0,
+      "attempted_landings_payload": 0,
+      "info_url": "https://www.blueorigin.com/",
+      "wiki_url": "https://en.wikipedia.org/wiki/Blue_Origin",
+      "social_media_links": []
+    },
+    "rocket": {
+      "id": 2581,
+      "configuration": {
+        "response_mode": "detailed",
+        "id": 138,
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/138/?format=json",
+        "name": "New Glenn",
+        "families": [
+          {
+            "response_mode": "detailed",
+            "id": 214,
+            "name": "New Glenn",
+            "manufacturer": [
+              {
+                "response_mode": "normal",
+                "id": 141,
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
+                "name": "Blue Origin",
+                "abbrev": "BO",
+                "type": {
+                  "id": 3,
+                  "name": "Commercial"
+                },
+                "featured": true,
+                "country": [
+                  {
+                    "id": 2,
+                    "name": "United States of America",
+                    "alpha_2_code": "US",
+                    "alpha_3_code": "USA",
+                    "nationality_name": "American",
+                    "nationality_name_composed": "Americano"
+                  }
+                ],
+                "description": "Blue Origin is an American privately funded aerospace manufacturer and spaceflight services company set up by Amazon.com founder Jeff Bezos with its headquarters in Kent, Washington. The company is developing technologies to enable private human access to space with the goal to dramatically lower costs and increase reliability. Blue Origin currently launches its New Shepard sub-orbital vehicle from its West Texas launch site, they are currently constructing a launch pad for their orbital vehicle New Glenn at Cape Canaveral LC-36.",
+                "administrator": "CEO: Dave Limp",
+                "founding_year": 2000,
+                "launchers": "New Shepard | New Glenn",
+                "spacecraft": "",
+                "parent": null,
+                "image": {
+                  "id": 5,
+                  "name": "[AUTO] Blue Origin - image",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_image_20190207032427.jpeg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184551.jpeg",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "logo": {
+                  "id": 116,
+                  "name": "[AUTO] Blue Origin - logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_logo_20190207032427.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184921.png",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "social_logo": {
+                  "id": 45,
+                  "name": "[AUTO] Blue Origin - social_logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_nation_20240222073724.jpg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184738.jpeg",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "total_launch_count": 41,
+                "consecutive_successful_launches": 0,
+                "successful_launches": 39,
+                "failed_launches": 2,
+                "pending_launches": 31,
+                "consecutive_successful_landings": 12,
+                "successful_landings": 38,
+                "failed_landings": 3,
+                "attempted_landings": 41,
+                "successful_landings_spacecraft": 38,
+                "failed_landings_spacecraft": 0,
+                "attempted_landings_spacecraft": 38,
+                "successful_landings_payload": 0,
+                "failed_landings_payload": 0,
+                "attempted_landings_payload": 0,
+                "info_url": "https://www.blueorigin.com/",
+                "wiki_url": "https://en.wikipedia.org/wiki/Blue_Origin",
+                "social_media_links": []
+              }
+            ],
+            "parent": null,
+            "description": "",
+            "active": true,
+            "maiden_flight": "2025-01-16",
+            "total_launch_count": 3,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 2,
+            "failed_launches": 1,
+            "pending_launches": 31,
+            "attempted_landings": 3,
+            "successful_landings": 2,
+            "failed_landings": 1,
+            "consecutive_successful_landings": 2
+          }
+        ],
+        "full_name": "New Glenn",
+        "variant": "",
+        "active": true,
+        "is_placeholder": false,
+        "manufacturer": {
+          "response_mode": "normal",
+          "id": 141,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
+          "name": "Blue Origin",
+          "abbrev": "BO",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          },
+          "featured": true,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "Blue Origin is an American privately funded aerospace manufacturer and spaceflight services company set up by Amazon.com founder Jeff Bezos with its headquarters in Kent, Washington. The company is developing technologies to enable private human access to space with the goal to dramatically lower costs and increase reliability. Blue Origin currently launches its New Shepard sub-orbital vehicle from its West Texas launch site, they are currently constructing a launch pad for their orbital vehicle New Glenn at Cape Canaveral LC-36.",
+          "administrator": "CEO: Dave Limp",
+          "founding_year": 2000,
+          "launchers": "New Shepard | New Glenn",
+          "spacecraft": "",
+          "parent": null,
+          "image": {
+            "id": 5,
+            "name": "[AUTO] Blue Origin - image",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_image_20190207032427.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184551.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "logo": {
+            "id": 116,
+            "name": "[AUTO] Blue Origin - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_logo_20190207032427.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184921.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 45,
+            "name": "[AUTO] Blue Origin - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue2520origin_nation_20240222073724.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184738.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 41,
+          "consecutive_successful_launches": 0,
+          "successful_launches": 39,
+          "failed_launches": 2,
+          "pending_launches": 31,
+          "consecutive_successful_landings": 12,
+          "successful_landings": 38,
+          "failed_landings": 3,
+          "attempted_landings": 41,
+          "successful_landings_spacecraft": 38,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 38,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://www.blueorigin.com/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Blue_Origin",
+          "social_media_links": []
+        },
+        "program": [],
+        "reusable": true,
+        "image": {
+          "id": 1794,
+          "name": "New Glenn on LC-36",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg",
+          "credit": "Blue Origin",
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "info_url": "https://www.blueorigin.com/new-glenn/",
+        "wiki_url": "https://en.wikipedia.org/wiki/New_Glenn",
+        "description": "The New Glenn is a privately funded orbital launch vehicle in development by Blue Origin. New Glenn is described as a 7-meter-diameter (23 ft), two- or three-stage rocket.",
+        "alias": "",
+        "min_stage": 2,
+        "max_stage": 2,
+        "length": 98.0,
+        "diameter": 7.0,
+        "maiden_flight": "2025-01-16",
+        "launch_cost": null,
+        "launch_mass": null,
+        "leo_capacity": 45000.0,
+        "gto_capacity": 13000.0,
+        "geo_capacity": null,
+        "sso_capacity": null,
+        "to_thrust": 17126.0,
+        "apogee": null,
+        "total_launch_count": 3,
+        "consecutive_successful_launches": 0,
+        "successful_launches": 2,
+        "failed_launches": 1,
+        "pending_launches": 31,
+        "attempted_landings": 3,
+        "successful_landings": 2,
+        "failed_landings": 1,
+        "consecutive_successful_landings": 2,
+        "fastest_turnaround": "P156DT14H29M59S"
+      },
+      "launcher_stage": [
+        {
+          "id": 813,
+          "type": "Core",
+          "reused": null,
+          "launcher_flight_number": null,
+          "launcher": {
+            "response_mode": "normal",
+            "id": 152,
+            "url": "https://ll.thespacedevs.com/2.3.0/launchers/152/?format=json",
+            "flight_proven": false,
+            "serial_number": "Unknown NG",
+            "is_placeholder": true,
+            "status": {
+              "id": 8,
+              "name": "N/A"
+            },
+            "image": {
+              "id": 1794,
+              "name": "New Glenn on LC-36",
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
+              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg",
+              "credit": "Blue Origin",
+              "license": {
+                "id": 1,
+                "name": "Unknown",
+                "priority": 9,
+                "link": null
+              },
+              "single_use": true,
+              "variants": []
+            },
+            "details": "Booster serial number unknown.",
+            "successful_landings": null,
+            "attempted_landings": null,
+            "flights": null,
+            "last_launch_date": null,
+            "first_launch_date": null,
+            "fastest_turnaround": null
+          },
+          "previous_flight_date": null,
+          "turn_around_time": null,
+          "landing": {
+            "id": 1867,
+            "url": "https://ll.thespacedevs.com/2.3.0/landings/1867/?format=json",
+            "attempt": true,
+            "success": null,
+            "description": "New Glenn booster will land on Jacklyn after its flight.",
+            "downrange_distance": null,
+            "landing_location": {
+              "id": 51,
+              "name": "Jacklyn",
+              "active": true,
+              "abbrev": "LPV1",
+              "description": "Jacklyn is Blue Origins first floating landing platform for New Glenn.",
+              "location": null,
+              "longitude": null,
+              "latitude": null,
+              "image": {
+                "id": 2195,
+                "name": "Jackllyn in Port Canaveral",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/jackllyn_in_por_image_20240904203154.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/jackllyn_in_por_image_thumbnail_20240904203155.jpeg",
+                "credit": "Blue Origin",
+                "license": {
+                  "id": 1,
+                  "name": "Unknown",
+                  "priority": 9,
+                  "link": null
+                },
+                "single_use": true,
+                "variants": []
+              },
+              "successful_landings": 2,
+              "attempted_landings": 3,
+              "failed_landings": 1,
+              "celestial_body": {
+                "response_mode": "normal",
+                "id": 1,
+                "name": "Earth",
+                "type": {
+                  "id": 1,
+                  "name": "Planet"
+                },
+                "diameter": 12742000.0,
+                "mass": 5.972168e+24,
+                "gravity": 9.80655,
+                "length_of_day": "1 00:00:00",
+                "atmosphere": true,
+                "image": {
+                  "id": 2040,
+                  "name": "Earth (Apollo 17)",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+                  "credit": "NASA",
+                  "license": {
+                    "id": 4,
+                    "name": "NASA Image and Media Guidelines",
+                    "priority": 0,
+                    "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+                "wiki_url": "https://en.wikipedia.org/wiki/Earth"
+              }
+            },
+            "type": {
+              "id": 1,
+              "name": "Autonomous Spaceport Drone Ship",
+              "abbrev": "ASDS",
+              "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
+            }
+          },
+          "previous_flight": null
+        }
+      ],
+      "spacecraft_stage": [],
+      "payloads": []
+    },
+    "mission": {
+      "id": 6001,
+      "name": "Amazon Leo (LN-01)",
+      "type": "Communications",
+      "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit that will offer broadband internet access, this constellation will be managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\n48 satellites will be carried on this New Glenn launch.",
+      "image": null,
+      "orbit": {
+        "id": 8,
+        "name": "Low Earth Orbit",
+        "abbrev": "LEO",
+        "celestial_body": {
+          "response_mode": "list",
+          "id": 1,
+          "name": "Earth"
+        }
+      },
+      "agencies": [
+        {
+          "response_mode": "normal",
+          "id": 1058,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1058/?format=json",
+          "name": "Amazon Leo",
+          "abbrev": "Amazon",
+          "type": {
+            "id": 5,
+            "name": "Private"
+          },
+          "featured": false,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "Amazon Leo, formerly known as Kuiper Systems LLC and Project Kuiper, is a subsidiary of Amazon that was established in 2019 to deploy a large satellite internet constellation to provide low-latency broadband internet connectivity.",
+          "administrator": "President: Rajeev Badyal",
+          "founding_year": 2019,
+          "launchers": "",
+          "spacecraft": "",
+          "parent": null,
+          "image": null,
+          "logo": null,
+          "social_logo": {
+            "id": 2550,
+            "name": "Amazon Leo social logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/amazon_leo_soci_image_20251117075814.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/amazon_leo_soci_image_thumbnail_20251117075815.png",
+            "credit": "Amazon Leo",
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 0,
+          "consecutive_successful_launches": 0,
+          "successful_launches": 0,
+          "failed_launches": 0,
+          "pending_launches": 0,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://leo.amazon.com/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Kuiper_Systems",
+          "social_media_links": [
+            {
+              "id": 335,
+              "social_media": {
+                "id": 3,
+                "name": "Homepage",
+                "url": null,
+                "logo": null
+              },
+              "url": "https://leo.amazon.com/"
+            },
+            {
+              "id": 336,
+              "social_media": {
+                "id": 4,
+                "name": "LinkedIn",
+                "url": "https://www.linkedin.com/",
+                "logo": {
+                  "id": 2321,
+                  "name": "LinkedIn logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_20250211191111.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_thumbnail_20250211191112.png",
+                  "credit": "LinkedIn",
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                }
+              },
+              "url": "https://www.linkedin.com/showcase/amazonleo/"
+            },
+            {
+              "id": 337,
+              "social_media": {
+                "id": 2,
+                "name": "Instagram",
+                "url": "https://instagram.com",
+                "logo": {
+                  "id": 2322,
+                  "name": "Instagram logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/instagram_logo_image_20250211191139.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/instagram_logo_image_thumbnail_20250211191139.png",
+                  "credit": "Instagram",
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                }
+              },
+              "url": "https://www.instagram.com/amazonleo_/"
+            },
+            {
+              "id": 338,
+              "social_media": {
+                "id": 1,
+                "name": "X",
+                "url": "https://x.com",
+                "logo": {
+                  "id": 2320,
+                  "name": "X logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_20250211191027.jpg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_thumbnail_20250211191027.jpeg",
+                  "credit": "X",
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                }
+              },
+              "url": "https://x.com/Amazonleo"
+            },
+            {
+              "id": 339,
+              "social_media": {
+                "id": 6,
+                "name": "Youtube",
+                "url": "https://www.youtube.com/",
+                "logo": {
+                  "id": 2356,
+                  "name": "YouTube logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_20250321073112.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_thumbnail_20250321073112.png",
+                  "credit": "YouTube",
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                }
+              },
+              "url": "https://www.youtube.com/@ProjectKuiper"
+            }
+          ]
+        }
+      ],
+      "info_urls": [],
+      "vid_urls": []
+    },
+    "pad": {
+      "id": 121,
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/121/?format=json",
+      "active": true,
+      "agencies": [
+        {
+          "response_mode": "normal",
+          "id": 161,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/161/?format=json",
+          "name": "United States Air Force",
+          "abbrev": "USAF",
+          "type": {
+            "id": 1,
+            "name": "Government"
+          },
+          "featured": false,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "The United States Air Force (USAF) is the air service branch of the United States Armed Forces, and is one of the eight uniformed services of the United States. Originally created on 1 August 1907, as a part of the United States Army Signal Corps, the USAF was established as a separate branch of the United States Armed Forces in 1947 with the enactment of the National Security Act of 1947.",
+          "administrator": "Commander-in-Chief: President of the US",
+          "founding_year": 1947,
+          "launchers": "",
+          "spacecraft": "",
+          "parent": null,
+          "image": null,
+          "logo": {
+            "id": 193,
+            "name": "[AUTO] United States Air Force - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520states2520air2520force_logo_20230804084626.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185152.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 99,
+            "name": "[AUTO] United States Air Force - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520states2520air2520force_nation_20230804085132.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184855.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          }
+        }
+      ],
+      "name": "Launch Complex 36A",
+      "image": null,
+      "description": null,
+      "info_url": null,
+      "wiki_url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Launch_Complex_36",
+      "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
+      "latitude": 28.4705556,
+      "longitude": -80.542194,
+      "country": {
+        "id": 2,
+        "name": "United States of America",
+        "alpha_2_code": "US",
+        "alpha_3_code": "USA",
+        "nationality_name": "American",
+        "nationality_name_composed": "Americano"
+      },
+      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_121_20200803143231.jpg",
+      "total_launch_count": 71,
+      "orbital_launch_attempt_count": 71,
+      "fastest_turnaround": "P46DT2H55M",
+      "location": {
+        "response_mode": "normal",
+        "id": 12,
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
+        "name": "Cape Canaveral SFS, FL, USA",
+        "celestial_body": {
+          "response_mode": "normal",
+          "id": 1,
+          "name": "Earth",
+          "type": {
+            "id": 1,
+            "name": "Planet"
+          },
+          "diameter": 12742000.0,
+          "mass": 5.972168e+24,
+          "gravity": 9.80655,
+          "length_of_day": "1 00:00:00",
+          "atmosphere": true,
+          "image": {
+            "id": 2040,
+            "name": "Earth (Apollo 17)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+            "credit": "NASA",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
+          "total_attempted_launches": 7707,
+          "successful_launches": 7149,
+          "failed_launches": 558,
+          "total_attempted_landings": 1406,
+          "successful_landings": 1356,
+          "failed_landings": 50
+        },
+        "active": true,
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        },
+        "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
+        "image": {
+          "id": 2200,
+          "name": "Cape Canaveral & KSC seen from orbit (STS-43)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_20240918151615.jpg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_thumbnail_20240918151616.jpeg",
+          "credit": "NASA",
+          "license": {
+            "id": 4,
+            "name": "NASA Image and Media Guidelines",
+            "priority": 0,
+            "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_12_20200803142519.jpg",
+        "longitude": -80.577778,
+        "latitude": 28.488889,
+        "timezone_name": "America/New_York",
+        "total_launch_count": 1136,
+        "total_landing_count": 85
+      }
+    },
+    "webcast_live": false,
+    "program": [
+      {
+        "response_mode": "normal",
+        "id": 27,
+        "url": "https://ll.thespacedevs.com/2.3.0/programs/27/?format=json",
+        "name": "Amazon Leo",
+        "image": {
+          "id": 1898,
+          "name": "Amazon Kuiper dish",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/project2520kui_program_20231228165031.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194059.jpeg",
+          "credit": "Amazon",
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "info_url": "https://en.wikipedia.org/wiki/Kuiper_Systems",
+        "wiki_url": "https://aboutamazon.com/what-we-do/devices-services/project-kuiper",
+        "description": "Amazon Leo is a satellite internet constellation aimed at providing high-speed, low-latency broadband connectivity to underserved and remote areas globally. The project involves deploying a constellation of low Earth orbit (LEO) satellites to create a satellite internet network capable of delivering reliable internet access.",
+        "agencies": [
+          {
+            "response_mode": "list",
+            "id": 1058,
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/1058/?format=json",
+            "name": "Amazon Leo",
+            "abbrev": "Amazon",
+            "type": {
+              "id": 5,
+              "name": "Private"
+            }
+          }
+        ],
+        "start_date": "2023-10-16T18:06:00Z",
+        "end_date": null,
+        "mission_patches": [],
+        "type": {
+          "id": 3,
+          "name": "Communication Constellation"
+        }
+      }
+    ],
+    "orbital_launch_attempt_count": 7716,
+    "location_launch_attempt_count": 1221,
+    "pad_launch_attempt_count": 77,
+    "agency_launch_attempt_count": 47,
+    "orbital_launch_attempt_count_year": 233,
+    "location_launch_attempt_count_year": 85,
+    "pad_launch_attempt_count_year": 6,
+    "agency_launch_attempt_count_year": 6,
+    "flightclub_url": null,
+    "updates": [
+      {
+        "id": 15122,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Reverted back to NET 2026 due to New Glenn GS1 booster static fire explosion. The payload was not loaded during the static fire.",
+        "info_url": "https://x.com/blueorigin/status/2060172114796204539",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-05-29T03:25:00Z"
+      },
+      {
+        "id": 15110,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Delayed to NET June 4.",
+        "info_url": "https://www.fly.faa.gov/adv/adv_spt",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-05-27T14:44:00Z"
+      },
+      {
+        "id": 15107,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET June 2, TBC.",
+        "info_url": "https://www.fly.faa.gov/adv/adv_spt",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-05-26T18:29:00Z"
+      },
+      {
+        "id": 11448,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET mid-2026.",
+        "info_url": "https://arstechnica.com/space/2025/06/the-second-launch-of-new-glenn-will-aim-for-mars/",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2025-06-30T19:19:00Z"
+      },
+      {
+        "id": 1540,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Added launch.",
+        "info_url": "https://www.blueorigin.com/news/amazon-selects-new-glenn-for-kuiper",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2022-04-06T07:14:51Z"
+      }
+    ],
+    "info_urls": [],
+    "vid_urls": [],
+    "timeline": [],
+    "pad_turnaround": "P184D",
+    "mission_patches": []
+  },
+  {
     "id": "eaff0f48-04b7-49fc-bee6-9afd9ec8cc5f",
     "url": "https://ll.thespacedevs.com/2.3.0/launches/eaff0f48-04b7-49fc-bee6-9afd9ec8cc5f/",
     "name": "Vega-C | IRIDE 2",
@@ -971,7 +1941,7 @@
         }
       ],
       "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-      "administrator": "CEO: Peter Schumacher",
+      "administrator": "CEO: Jason Kim",
       "founding_year": 2014,
       "launchers": "",
       "spacecraft": "",
@@ -1061,7 +2031,7 @@
                   }
                 ],
                 "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-                "administrator": "CEO: Peter Schumacher",
+                "administrator": "CEO: Jason Kim",
                 "founding_year": 2014,
                 "launchers": "",
                 "spacecraft": "",
@@ -1158,7 +2128,7 @@
             }
           ],
           "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-          "administrator": "CEO: Peter Schumacher",
+          "administrator": "CEO: Jason Kim",
           "founding_year": 2014,
           "launchers": "",
           "spacecraft": "",
@@ -1528,7 +2498,7 @@
         }
       ],
       "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-      "administrator": "CEO: Peter Schumacher",
+      "administrator": "CEO: Jason Kim",
       "founding_year": 2014,
       "launchers": "",
       "spacecraft": "",
@@ -1618,7 +2588,7 @@
                   }
                 ],
                 "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-                "administrator": "CEO: Peter Schumacher",
+                "administrator": "CEO: Jason Kim",
                 "founding_year": 2014,
                 "launchers": "",
                 "spacecraft": "",
@@ -1715,7 +2685,7 @@
             }
           ],
           "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-          "administrator": "CEO: Peter Schumacher",
+          "administrator": "CEO: Jason Kim",
           "founding_year": 2014,
           "launchers": "",
           "spacecraft": "",
@@ -2061,7 +3031,7 @@
         }
       ],
       "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-      "administrator": "CEO: Peter Schumacher",
+      "administrator": "CEO: Jason Kim",
       "founding_year": 2014,
       "launchers": "",
       "spacecraft": "",
@@ -2151,7 +3121,7 @@
                   }
                 ],
                 "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-                "administrator": "CEO: Peter Schumacher",
+                "administrator": "CEO: Jason Kim",
                 "founding_year": 2014,
                 "launchers": "",
                 "spacecraft": "",
@@ -2248,7 +3218,7 @@
             }
           ],
           "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-          "administrator": "CEO: Peter Schumacher",
+          "administrator": "CEO: Jason Kim",
           "founding_year": 2014,
           "launchers": "",
           "spacecraft": "",
@@ -2626,7 +3596,7 @@
         }
       ],
       "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-      "administrator": "CEO: Peter Schumacher",
+      "administrator": "CEO: Jason Kim",
       "founding_year": 2014,
       "launchers": "",
       "spacecraft": "",
@@ -2716,7 +3686,7 @@
                   }
                 ],
                 "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-                "administrator": "CEO: Peter Schumacher",
+                "administrator": "CEO: Jason Kim",
                 "founding_year": 2014,
                 "launchers": "",
                 "spacecraft": "",
@@ -2813,7 +3783,7 @@
             }
           ],
           "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-          "administrator": "CEO: Peter Schumacher",
+          "administrator": "CEO: Jason Kim",
           "founding_year": 2014,
           "launchers": "",
           "spacecraft": "",
@@ -3080,7 +4050,7 @@
   },
   {
     "id": "80b587cd-ca6f-4b8f-b026-1d02889a1019",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/80b587cd-ca6f-4b8f-b026-1d02889a1019/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/80b587cd-ca6f-4b8f-b026-1d02889a1019/?format=json",
     "name": "Firefly Alpha Block 2 | ConnectedCosmos Launch 4",
     "response_mode": "detailed",
     "slug": "firefly-alpha-block-2-connectedcosmos-launch-4",
@@ -3124,7 +4094,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 265,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
       "name": "Firefly Aerospace",
       "abbrev": "FA",
       "type": {
@@ -3143,7 +4113,7 @@
         }
       ],
       "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-      "administrator": "CEO: Peter Schumacher",
+      "administrator": "CEO: Jason Kim",
       "founding_year": 2014,
       "launchers": "",
       "spacecraft": "",
@@ -3203,7 +4173,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 551,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/551/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/551/?format=json",
         "name": "Firefly Alpha Block 2",
         "families": [
           {
@@ -3214,7 +4184,7 @@
               {
                 "response_mode": "normal",
                 "id": 265,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
                 "name": "Firefly Aerospace",
                 "abbrev": "FA",
                 "type": {
@@ -3233,7 +4203,7 @@
                   }
                 ],
                 "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-                "administrator": "CEO: Peter Schumacher",
+                "administrator": "CEO: Jason Kim",
                 "founding_year": 2014,
                 "launchers": "",
                 "spacecraft": "",
@@ -3311,7 +4281,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 265,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
           "name": "Firefly Aerospace",
           "abbrev": "FA",
           "type": {
@@ -3330,7 +4300,7 @@
             }
           ],
           "description": "Firefly Aerospace is an American private aerospace firm based in Austin, Texas, that develops small and medium-sized launch vehicles for commercial launches to orbit.",
-          "administrator": "CEO: Peter Schumacher",
+          "administrator": "CEO: Jason Kim",
           "founding_year": 2014,
           "launchers": "",
           "spacecraft": "",
@@ -3456,7 +4426,7 @@
     },
     "pad": {
       "id": 39,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/39/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/39/?format=json",
       "active": true,
       "agencies": [],
       "name": "Space Launch Complex 2W",
@@ -3496,7 +4466,7 @@
       "location": {
         "response_mode": "normal",
         "id": 11,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=json",
         "name": "Vandenberg SFB, CA, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -3597,7 +4567,7 @@
   },
   {
     "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/?format=json",
     "name": "RFA One | Maiden Flight",
     "response_mode": "detailed",
     "slug": "rfa-one-maiden-flight",
@@ -3641,7 +4611,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 1045,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/?format=json",
       "name": "Rocket Factory Augsburg",
       "abbrev": "RFA",
       "type": {
@@ -3720,7 +4690,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 488,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/488/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/488/?format=json",
         "name": "RFA One",
         "families": [],
         "full_name": "RFA One",
@@ -3730,7 +4700,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 1045,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/?format=json",
           "name": "Rocket Factory Augsburg",
           "abbrev": "RFA",
           "type": {
@@ -3873,7 +4843,7 @@
         {
           "response_mode": "normal",
           "id": 1045,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/?format=json",
           "name": "Rocket Factory Augsburg",
           "abbrev": "RFA",
           "type": {
@@ -3953,13 +4923,13 @@
     },
     "pad": {
       "id": 205,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/205/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/205/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 1045,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1045/?format=json",
           "name": "Rocket Factory Augsburg",
           "abbrev": "RFA",
           "type": {
@@ -4039,7 +5009,7 @@
       "location": {
         "response_mode": "normal",
         "id": 157,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/157/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/157/?format=json",
         "name": "SaxaVord Spaceport",
         "celestial_body": {
           "response_mode": "normal",
@@ -5565,7 +6535,7 @@
   },
   {
     "id": "280fba47-8e6e-4a4f-8bdd-b9687d99a9c5",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/280fba47-8e6e-4a4f-8bdd-b9687d99a9c5/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/280fba47-8e6e-4a4f-8bdd-b9687d99a9c5/?format=json",
     "name": "Electron | BlackSky Gen-3 8",
     "response_mode": "detailed",
     "slug": "electron-blacksky-gen-3-8",
@@ -5609,7 +6579,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 147,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
       "name": "Rocket Lab",
       "abbrev": "RL",
       "type": {
@@ -5702,7 +6672,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 26,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/26/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/26/?format=json",
         "name": "Electron",
         "families": [],
         "full_name": "Electron",
@@ -5712,7 +6682,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 147,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
           "name": "Rocket Lab",
           "abbrev": "RL",
           "type": {
@@ -5871,7 +6841,7 @@
     },
     "pad": {
       "id": 210,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/210/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/210/?format=json",
       "active": true,
       "agencies": [],
       "name": "Unknown Pad",
@@ -5897,7 +6867,7 @@
       "location": {
         "response_mode": "normal",
         "id": 10,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/10/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/10/?format=json",
         "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
         "celestial_body": {
           "response_mode": "normal",
@@ -5998,7 +6968,7 @@
   },
   {
     "id": "54e907ad-f988-488b-ab35-cd86f63edf8d",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/54e907ad-f988-488b-ab35-cd86f63edf8d/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/54e907ad-f988-488b-ab35-cd86f63edf8d/?format=json",
     "name": "Electron | BlackSky Gen-3 9",
     "response_mode": "detailed",
     "slug": "electron-blacksky-gen-3-9",
@@ -6042,7 +7012,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 147,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
       "name": "Rocket Lab",
       "abbrev": "RL",
       "type": {
@@ -6135,7 +7105,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 26,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/26/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/26/?format=json",
         "name": "Electron",
         "families": [],
         "full_name": "Electron",
@@ -6145,7 +7115,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 147,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
           "name": "Rocket Lab",
           "abbrev": "RL",
           "type": {
@@ -6304,7 +7274,7 @@
     },
     "pad": {
       "id": 210,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/210/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/210/?format=json",
       "active": true,
       "agencies": [],
       "name": "Unknown Pad",
@@ -6330,7 +7300,7 @@
       "location": {
         "response_mode": "normal",
         "id": 10,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/10/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/10/?format=json",
         "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
         "celestial_body": {
           "response_mode": "normal",
@@ -15366,7 +16336,7 @@
   },
   {
     "id": "be50d3a3-1385-4371-a4dd-d7ab4969be59",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/be50d3a3-1385-4371-a4dd-d7ab4969be59/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/be50d3a3-1385-4371-a4dd-d7ab4969be59/?format=json",
     "name": "H3-24 | HTV-X3",
     "response_mode": "detailed",
     "slug": "h3-24-htv-x3",
@@ -15410,7 +16380,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 98,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/?format=json",
       "name": "Mitsubishi Heavy Industries",
       "abbrev": "MHI",
       "type": {
@@ -15503,7 +16473,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 204,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/204/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/204/?format=json",
         "name": "H3-24",
         "families": [
           {
@@ -15514,7 +16484,7 @@
               {
                 "response_mode": "normal",
                 "id": 98,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/?format=json",
                 "name": "Mitsubishi Heavy Industries",
                 "abbrev": "MHI",
                 "type": {
@@ -15625,7 +16595,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 98,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/98/?format=json",
           "name": "Mitsubishi Heavy Industries",
           "abbrev": "MHI",
           "type": {
@@ -15784,13 +16754,13 @@
     },
     "pad": {
       "id": 209,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/209/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/209/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 37,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
           "name": "Japan Aerospace Exploration Agency",
           "abbrev": "JAXA",
           "type": {
@@ -15898,7 +16868,7 @@
       "location": {
         "response_mode": "normal",
         "id": 26,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/26/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/26/?format=json",
         "name": "Tanegashima Space Center, Japan",
         "celestial_body": {
           "response_mode": "normal",
@@ -15975,7 +16945,7 @@
       {
         "response_mode": "normal",
         "id": 17,
-        "url": "https://ll.thespacedevs.com/2.3.0/programs/17/",
+        "url": "https://ll.thespacedevs.com/2.3.0/programs/17/?format=json",
         "name": "International Space Station",
         "image": {
           "id": 1874,
@@ -15999,7 +16969,7 @@
           {
             "response_mode": "list",
             "id": 16,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/16/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/16/?format=json",
             "name": "Canadian Space Agency",
             "abbrev": "CSA",
             "type": {
@@ -16010,7 +16980,7 @@
           {
             "response_mode": "list",
             "id": 27,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
             "name": "European Space Agency",
             "abbrev": "ESA",
             "type": {
@@ -16021,7 +16991,7 @@
           {
             "response_mode": "list",
             "id": 37,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
             "name": "Japan Aerospace Exploration Agency",
             "abbrev": "JAXA",
             "type": {
@@ -16032,7 +17002,7 @@
           {
             "response_mode": "list",
             "id": 44,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
             "name": "National Aeronautics and Space Administration",
             "abbrev": "NASA",
             "type": {
@@ -16043,7 +17013,7 @@
           {
             "response_mode": "list",
             "id": 63,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/63/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/63/?format=json",
             "name": "Russian Federal Space Agency (ROSCOSMOS)",
             "abbrev": "RFSA",
             "type": {
@@ -16088,7 +17058,7 @@
   },
   {
     "id": "220e6d9f-33dc-4533-8a48-535ba4c559e2",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/220e6d9f-33dc-4533-8a48-535ba4c559e2/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/220e6d9f-33dc-4533-8a48-535ba4c559e2/?format=json",
     "name": "GSLV Mk II | IDRSS-2",
     "response_mode": "detailed",
     "slug": "gslv-mk-ii-idrss-2",
@@ -16132,7 +17102,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 31,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
       "name": "Indian Space Research Organization",
       "abbrev": "ISRO",
       "type": {
@@ -16225,7 +17195,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 168,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/168/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/168/?format=json",
         "name": "GSLV Mk II",
         "families": [
           {
@@ -16236,7 +17206,7 @@
               {
                 "response_mode": "normal",
                 "id": 31,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
                 "name": "Indian Space Research Organization",
                 "abbrev": "ISRO",
                 "type": {
@@ -16347,7 +17317,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -16504,7 +17474,7 @@
         {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -16598,13 +17568,13 @@
     },
     "pad": {
       "id": 82,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/82/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/82/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -16712,7 +17682,7 @@
       "location": {
         "response_mode": "normal",
         "id": 14,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/?format=json",
         "name": "Satish Dhawan Space Centre, India",
         "celestial_body": {
           "response_mode": "normal",
@@ -17428,7 +18398,7 @@
   },
   {
     "id": "c101b9da-2165-4d7b-aa9e-12a965ef8cd2",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/c101b9da-2165-4d7b-aa9e-12a965ef8cd2/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/c101b9da-2165-4d7b-aa9e-12a965ef8cd2/?format=json",
     "name": "GSLV Mk II | IDRSS-1",
     "response_mode": "detailed",
     "slug": "gslv-mk-ii-idrss-1",
@@ -17472,7 +18442,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 31,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
       "name": "Indian Space Research Organization",
       "abbrev": "ISRO",
       "type": {
@@ -17565,7 +18535,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 168,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/168/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/168/?format=json",
         "name": "GSLV Mk II",
         "families": [
           {
@@ -17576,7 +18546,7 @@
               {
                 "response_mode": "normal",
                 "id": 31,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
                 "name": "Indian Space Research Organization",
                 "abbrev": "ISRO",
                 "type": {
@@ -17687,7 +18657,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -17844,7 +18814,7 @@
         {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -17938,13 +18908,13 @@
     },
     "pad": {
       "id": 82,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/82/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/82/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -18052,7 +19022,7 @@
       "location": {
         "response_mode": "normal",
         "id": 14,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/?format=json",
         "name": "Satish Dhawan Space Centre, India",
         "celestial_body": {
           "response_mode": "normal",
@@ -18144,7 +19114,7 @@
   },
   {
     "id": "9c377972-9088-401f-bd63-c324c6941981",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/9c377972-9088-401f-bd63-c324c6941981/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/9c377972-9088-401f-bd63-c324c6941981/?format=json",
     "name": "PSLV | ConnectedCosmos",
     "response_mode": "detailed",
     "slug": "pslv-connectedcosmos",
@@ -18188,7 +19158,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 31,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
       "name": "Indian Space Research Organization",
       "abbrev": "ISRO",
       "type": {
@@ -18281,7 +19251,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 7,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/7/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/7/?format=json",
         "name": "PSLV",
         "families": [
           {
@@ -18292,7 +19262,7 @@
               {
                 "response_mode": "normal",
                 "id": 31,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
                 "name": "Indian Space Research Organization",
                 "abbrev": "ISRO",
                 "type": {
@@ -18403,7 +19373,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -18562,13 +19532,13 @@
     },
     "pad": {
       "id": 50,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/50/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/50/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/?format=json",
           "name": "Indian Space Research Organization",
           "abbrev": "ISRO",
           "type": {
@@ -18676,7 +19646,7 @@
       "location": {
         "response_mode": "normal",
         "id": 14,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/?format=json",
         "name": "Satish Dhawan Space Centre, India",
         "celestial_body": {
           "response_mode": "normal",
@@ -18777,7 +19747,7 @@
   },
   {
     "id": "9d402fb6-9115-424d-b6f0-bd3b13ee310e",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/9d402fb6-9115-424d-b6f0-bd3b13ee310e/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/9d402fb6-9115-424d-b6f0-bd3b13ee310e/?format=json",
     "name": "Long March 5 | Chang'e 7",
     "response_mode": "detailed",
     "slug": "long-march-5-change-7",
@@ -18821,7 +19791,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 88,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/?format=json",
       "name": "China Aerospace Science and Technology Corporation",
       "abbrev": "CASC",
       "type": {
@@ -18914,7 +19884,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 128,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/128/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/128/?format=json",
         "name": "Long March 5",
         "families": [
           {
@@ -18925,7 +19895,7 @@
               {
                 "response_mode": "normal",
                 "id": 88,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/?format=json",
                 "name": "China Aerospace Science and Technology Corporation",
                 "abbrev": "CASC",
                 "type": {
@@ -19036,7 +20006,7 @@
               {
                 "response_mode": "normal",
                 "id": 88,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/?format=json",
                 "name": "China Aerospace Science and Technology Corporation",
                 "abbrev": "CASC",
                 "type": {
@@ -19133,7 +20103,7 @@
                 {
                   "response_mode": "normal",
                   "id": 88,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/?format=json",
                   "name": "China Aerospace Science and Technology Corporation",
                   "abbrev": "CASC",
                   "type": {
@@ -19227,7 +20197,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 88,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/?format=json",
           "name": "China Aerospace Science and Technology Corporation",
           "abbrev": "CASC",
           "type": {
@@ -19386,7 +20356,7 @@
     },
     "pad": {
       "id": 175,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/175/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/175/?format=json",
       "active": true,
       "agencies": [],
       "name": "101",
@@ -19426,7 +20396,7 @@
       "location": {
         "response_mode": "normal",
         "id": 8,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/8/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/8/?format=json",
         "name": "Wenchang Space Launch Site, People's Republic of China",
         "celestial_body": {
           "response_mode": "normal",
@@ -19580,7 +20550,7 @@
         "agency": {
           "response_mode": "list",
           "id": 17,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/17/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/17/?format=json",
           "name": "China National Space Administration",
           "abbrev": "CNSA",
           "type": {
@@ -20830,7 +21800,7 @@
   },
   {
     "id": "a96ece1c-c745-43cc-a08a-b623e7b93957",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/a96ece1c-c745-43cc-a08a-b623e7b93957/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/a96ece1c-c745-43cc-a08a-b623e7b93957/?format=json",
     "name": "Neutron | Maiden Flight",
     "response_mode": "detailed",
     "slug": "neutron-maiden-flight",
@@ -20874,7 +21844,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 147,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
       "name": "Rocket Lab",
       "abbrev": "RL",
       "type": {
@@ -20967,7 +21937,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 476,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/476/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/476/?format=json",
         "name": "Neutron",
         "families": [],
         "full_name": "Neutron",
@@ -20977,7 +21947,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 147,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
           "name": "Rocket Lab",
           "abbrev": "RL",
           "type": {
@@ -21134,7 +22104,7 @@
         {
           "response_mode": "normal",
           "id": 147,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
           "name": "Rocket Lab",
           "abbrev": "RL",
           "type": {
@@ -21228,13 +22198,13 @@
     },
     "pad": {
       "id": 234,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/234/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/234/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 147,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/?format=json",
           "name": "Rocket Lab",
           "abbrev": "RL",
           "type": {
@@ -21328,7 +22298,7 @@
       "location": {
         "response_mode": "normal",
         "id": 21,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/21/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/21/?format=json",
         "name": "Wallops Flight Facility, Virginia, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -21457,934 +22427,6 @@
     "vid_urls": [],
     "timeline": [],
     "pad_turnaround": "P0D",
-    "mission_patches": []
-  },
-  {
-    "id": "ca680864-788f-4096-93e2-c09f1b2193c9",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/ca680864-788f-4096-93e2-c09f1b2193c9/",
-    "name": "LVM-3 | Gaganyaan-2",
-    "response_mode": "detailed",
-    "slug": "lvm-3-gaganyaan-2",
-    "launch_designator": null,
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD",
-      "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-    },
-    "last_updated": "2026-08-06T15:10:18Z",
-    "net": "2027-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 14,
-      "name": "Year",
-      "abbrev": "Y",
-      "description": "The T-0 is expected in the given year."
-    },
-    "window_end": "2027-12-31T00:00:00Z",
-    "window_start": "2027-12-31T00:00:00Z",
-    "image": {
-      "id": 1784,
-      "name": "[AUTO] LVM-3 (GSLV Mk III) - image",
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk2520iii_image_20190604000938.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193746.jpeg",
-      "credit": null,
-      "license": {
-        "id": 1,
-        "name": "Unknown",
-        "priority": 9,
-        "link": null
-      },
-      "single_use": true,
-      "variants": []
-    },
-    "infographic": null,
-    "probability": null,
-    "weather_concerns": null,
-    "failreason": "",
-    "hashtag": null,
-    "launch_service_provider": {
-      "response_mode": "normal",
-      "id": 31,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
-      "name": "Indian Space Research Organization",
-      "abbrev": "ISRO",
-      "type": {
-        "id": 1,
-        "name": "Government"
-      },
-      "featured": true,
-      "country": [
-        {
-          "id": 9,
-          "name": "India",
-          "alpha_2_code": "IN",
-          "alpha_3_code": "IND",
-          "nationality_name": "Indian",
-          "nationality_name_composed": "Indo"
-        }
-      ],
-      "description": "The Indian Space Research Organisation (ISRO) is the space agency of the Government of India headquartered in the city of Bangalore. Its vision is to \"harness space technology for national development while pursuing space science research and planetary exploration.\"",
-      "administrator": "Chairman: V. Narayanan",
-      "founding_year": 1969,
-      "launchers": "PSLV | GSLV",
-      "spacecraft": "Gaganyaan",
-      "parent": null,
-      "image": {
-        "id": 14,
-        "name": "[AUTO] Indian Space Research Organization - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_image_20190215225409.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184615.jpeg",
-        "credit": null,
-        "license": {
-          "id": 1,
-          "name": "Unknown",
-          "priority": 9,
-          "link": null
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "logo": {
-        "id": 141,
-        "name": "[AUTO] Indian Space Research Organization - logo",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_logo_20190215225409.png",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185007.png",
-        "credit": null,
-        "license": {
-          "id": 1,
-          "name": "Unknown",
-          "priority": 9,
-          "link": null
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "social_logo": {
-        "id": 63,
-        "name": "[AUTO] Indian Space Research Organization - social_logo",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_nation_20230624125733.jpg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184805.jpeg",
-        "credit": null,
-        "license": {
-          "id": 1,
-          "name": "Unknown",
-          "priority": 9,
-          "link": null
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "total_launch_count": 101,
-      "consecutive_successful_launches": 2,
-      "successful_launches": 86,
-      "failed_launches": 15,
-      "pending_launches": 20,
-      "consecutive_successful_landings": 0,
-      "successful_landings": 0,
-      "failed_landings": 0,
-      "attempted_landings": 0,
-      "successful_landings_spacecraft": 0,
-      "failed_landings_spacecraft": 0,
-      "attempted_landings_spacecraft": 0,
-      "successful_landings_payload": 1,
-      "failed_landings_payload": 1,
-      "attempted_landings_payload": 2,
-      "info_url": "https://www.isro.gov.in/",
-      "wiki_url": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organization",
-      "social_media_links": []
-    },
-    "rocket": {
-      "id": 7523,
-      "configuration": {
-        "response_mode": "detailed",
-        "id": 172,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/172/",
-        "name": "LVM-3 (GSLV Mk III)",
-        "families": [
-          {
-            "response_mode": "detailed",
-            "id": 84,
-            "name": "GSLV",
-            "manufacturer": [
-              {
-                "response_mode": "normal",
-                "id": 31,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
-                "name": "Indian Space Research Organization",
-                "abbrev": "ISRO",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                },
-                "featured": true,
-                "country": [
-                  {
-                    "id": 9,
-                    "name": "India",
-                    "alpha_2_code": "IN",
-                    "alpha_3_code": "IND",
-                    "nationality_name": "Indian",
-                    "nationality_name_composed": "Indo"
-                  }
-                ],
-                "description": "The Indian Space Research Organisation (ISRO) is the space agency of the Government of India headquartered in the city of Bangalore. Its vision is to \"harness space technology for national development while pursuing space science research and planetary exploration.\"",
-                "administrator": "Chairman: V. Narayanan",
-                "founding_year": 1969,
-                "launchers": "PSLV | GSLV",
-                "spacecraft": "Gaganyaan",
-                "parent": null,
-                "image": {
-                  "id": 14,
-                  "name": "[AUTO] Indian Space Research Organization - image",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_image_20190215225409.jpeg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184615.jpeg",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "logo": {
-                  "id": 141,
-                  "name": "[AUTO] Indian Space Research Organization - logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_logo_20190215225409.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185007.png",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "social_logo": {
-                  "id": 63,
-                  "name": "[AUTO] Indian Space Research Organization - social_logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_nation_20230624125733.jpg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184805.jpeg",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "total_launch_count": 101,
-                "consecutive_successful_launches": 2,
-                "successful_launches": 86,
-                "failed_launches": 15,
-                "pending_launches": 20,
-                "consecutive_successful_landings": 0,
-                "successful_landings": 0,
-                "failed_landings": 0,
-                "attempted_landings": 0,
-                "successful_landings_spacecraft": 0,
-                "failed_landings_spacecraft": 0,
-                "attempted_landings_spacecraft": 0,
-                "successful_landings_payload": 1,
-                "failed_landings_payload": 1,
-                "attempted_landings_payload": 2,
-                "info_url": "https://www.isro.gov.in/",
-                "wiki_url": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organization",
-                "social_media_links": []
-              }
-            ],
-            "parent": null,
-            "description": "",
-            "active": true,
-            "maiden_flight": "2001-04-18",
-            "total_launch_count": 29,
-            "consecutive_successful_launches": 11,
-            "successful_launches": 23,
-            "failed_launches": 6,
-            "pending_launches": 11,
-            "attempted_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "consecutive_successful_landings": 0
-          }
-        ],
-        "full_name": "Launch Vehicle Mark-3 (GSLV Mk III)",
-        "variant": "",
-        "active": true,
-        "is_placeholder": false,
-        "manufacturer": {
-          "response_mode": "normal",
-          "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
-          "name": "Indian Space Research Organization",
-          "abbrev": "ISRO",
-          "type": {
-            "id": 1,
-            "name": "Government"
-          },
-          "featured": true,
-          "country": [
-            {
-              "id": 9,
-              "name": "India",
-              "alpha_2_code": "IN",
-              "alpha_3_code": "IND",
-              "nationality_name": "Indian",
-              "nationality_name_composed": "Indo"
-            }
-          ],
-          "description": "The Indian Space Research Organisation (ISRO) is the space agency of the Government of India headquartered in the city of Bangalore. Its vision is to \"harness space technology for national development while pursuing space science research and planetary exploration.\"",
-          "administrator": "Chairman: V. Narayanan",
-          "founding_year": 1969,
-          "launchers": "PSLV | GSLV",
-          "spacecraft": "Gaganyaan",
-          "parent": null,
-          "image": {
-            "id": 14,
-            "name": "[AUTO] Indian Space Research Organization - image",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_image_20190215225409.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184615.jpeg",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "logo": {
-            "id": 141,
-            "name": "[AUTO] Indian Space Research Organization - logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_logo_20190215225409.png",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185007.png",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "social_logo": {
-            "id": 63,
-            "name": "[AUTO] Indian Space Research Organization - social_logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_nation_20230624125733.jpg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184805.jpeg",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "total_launch_count": 101,
-          "consecutive_successful_launches": 2,
-          "successful_launches": 86,
-          "failed_launches": 15,
-          "pending_launches": 20,
-          "consecutive_successful_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "attempted_landings": 0,
-          "successful_landings_spacecraft": 0,
-          "failed_landings_spacecraft": 0,
-          "attempted_landings_spacecraft": 0,
-          "successful_landings_payload": 1,
-          "failed_landings_payload": 1,
-          "attempted_landings_payload": 2,
-          "info_url": "https://www.isro.gov.in/",
-          "wiki_url": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organization",
-          "social_media_links": []
-        },
-        "program": [],
-        "reusable": false,
-        "image": {
-          "id": 1784,
-          "name": "[AUTO] LVM-3 (GSLV Mk III) - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk2520iii_image_20190604000938.jpg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193746.jpeg",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle",
-        "description": "The Launch Vehicle Mark-3 (LVM-3), previously called Geosynchronous Satellite Launch Vehicle Mark III (GSLV Mk III), is a three-stage medium-lift launch vehicle developed by the Indian Space Research Organisation (ISRO). It is designed to launch satellites into geostationary orbit, and is intended as a launch vehicle for crewed missions under the Indian Human Spaceflight Programme.",
-        "alias": "",
-        "min_stage": 0,
-        "max_stage": 3,
-        "length": 43.4,
-        "diameter": 4.0,
-        "maiden_flight": "2014-12-18",
-        "launch_cost": 46000000,
-        "launch_mass": 629.0,
-        "leo_capacity": 10000.0,
-        "gto_capacity": 5000.0,
-        "geo_capacity": null,
-        "sso_capacity": null,
-        "to_thrust": 11898.0,
-        "apogee": 40000.0,
-        "total_launch_count": 9,
-        "consecutive_successful_launches": 9,
-        "successful_launches": 9,
-        "failed_launches": 0,
-        "pending_launches": 7,
-        "attempted_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "consecutive_successful_landings": 0,
-        "fastest_turnaround": "P51DT15H29M30S"
-      },
-      "launcher_stage": [],
-      "spacecraft_stage": [
-        {
-          "id": 771,
-          "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_flights/771/",
-          "destination": "Low Earth Orbit",
-          "mission_end": null,
-          "spacecraft": {
-            "response_mode": "normal",
-            "id": 548,
-            "url": "https://ll.thespacedevs.com/2.3.0/spacecraft/548/",
-            "name": "Gaganyaan G2",
-            "serial_number": null,
-            "is_placeholder": false,
-            "image": {
-              "id": 1914,
-              "name": "[AUTO] Gaganyaan - image",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gaganyaan_image_20231021132705.jpeg",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194125.jpeg",
-              "credit": null,
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            },
-            "in_space": false,
-            "time_in_space": "P0D",
-            "time_docked": "P0D",
-            "flights_count": 0,
-            "mission_ends_count": 0,
-            "status": {
-              "id": 4,
-              "name": "Single Use"
-            },
-            "description": "Second operational Gaganyaan capsule.",
-            "spacecraft_config": {
-              "response_mode": "detailed",
-              "id": 29,
-              "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_configurations/29/",
-              "name": "Gaganyaan",
-              "type": {
-                "id": 2,
-                "name": "Capsule"
-              },
-              "agency": {
-                "response_mode": "normal",
-                "id": 1031,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1031/",
-                "name": "Hindustan Aeronautics Limited",
-                "abbrev": "HAL",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                },
-                "featured": false,
-                "country": [
-                  {
-                    "id": 9,
-                    "name": "India",
-                    "alpha_2_code": "IN",
-                    "alpha_3_code": "IND",
-                    "nationality_name": "Indian",
-                    "nationality_name_composed": "Indo"
-                  }
-                ],
-                "description": "Hindustan Aeronautics Limited is an Indian state-owned aerospace and defence company, headquartered in Bengaluru, India. Established on 23 December 1940, HAL is one of the oldest and largest aerospace and defence manufacturers in the world.",
-                "administrator": "Chairman: R. Madhavan",
-                "founding_year": 1940,
-                "launchers": "",
-                "spacecraft": "Gaganyaan",
-                "parent": null,
-                "image": {
-                  "id": 13,
-                  "name": "[AUTO] Hindustan Aeronautics Limited - image",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/hindustan_aeron_image_20220205093649.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184612.png",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "logo": {
-                  "id": 139,
-                  "name": "[AUTO] Hindustan Aeronautics Limited - logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/hindustan2520aeronautics2520limited_logo_20220205093649.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185003.png",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "social_logo": {
-                  "id": 61,
-                  "name": "[AUTO] Hindustan Aeronautics Limited - social_logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/hindustan2520aeronautics2520limited_nation_20220205093649.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184802.png",
-                  "credit": null,
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                }
-              },
-              "family": [],
-              "in_use": true,
-              "image": {
-                "id": 1914,
-                "name": "[AUTO] Gaganyaan - image",
-                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gaganyaan_image_20231021132705.jpeg",
-                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194125.jpeg",
-                "credit": null,
-                "license": {
-                  "id": 1,
-                  "name": "Unknown",
-                  "priority": 9,
-                  "link": null
-                },
-                "single_use": true,
-                "variants": []
-              },
-              "capability": "The spacecraft is being designed to carry three people, and a planned upgraded version will be equipped with rendezvous and docking capability.",
-              "history": "This Hindustan Aeronautics Limited manufactured crew module had its first uncrewed experimental flight on 18 December 2014 as part of a suborbital test flight of the GSLV Mark III rocket.",
-              "details": "Gaganyaan is an Indian crewed orbital spacecraft intended to be the formative spacecraft of the Indian Human Spaceflight Programme.",
-              "maiden_flight": "2023-10-21",
-              "height": 3.58,
-              "diameter": 3.5,
-              "human_rated": true,
-              "crew_capacity": 3,
-              "payload_capacity": null,
-              "payload_return_capacity": null,
-              "flight_life": "Up to seven days in orbit",
-              "wiki_link": "https://en.wikipedia.org/wiki/Gaganyaan",
-              "info_link": "https://www.isro.gov.in/frequently-asked-questions/gaganyaan",
-              "spacecraft_flown": 1,
-              "total_launch_count": 1,
-              "successful_launches": 1,
-              "failed_launches": 0,
-              "attempted_landings": 1,
-              "successful_landings": 1,
-              "failed_landings": 0,
-              "fastest_turnaround": null
-            },
-            "fastest_turnaround": null
-          },
-          "landing": {
-            "id": 453,
-            "url": "https://ll.thespacedevs.com/2.3.0/landings/453/",
-            "attempt": true,
-            "success": null,
-            "description": "The Gaganyaan spacecraft will splashdown in the Bay of Bengal after this flight.",
-            "downrange_distance": null,
-            "landing_location": {
-              "id": 31,
-              "name": "Bay of Bengal",
-              "active": true,
-              "abbrev": "BB",
-              "description": "Northeastern part of the Indian Ocean.",
-              "location": null,
-              "longitude": null,
-              "latitude": null,
-              "image": {
-                "id": 2231,
-                "name": "Bay of Bengal imaged by Terra",
-                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bay_of_bengal_i_image_20240920090001.jpg",
-                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bay_of_bengal_i_image_thumbnail_20240920090001.jpeg",
-                "credit": "NASA",
-                "license": {
-                  "id": 4,
-                  "name": "NASA Image and Media Guidelines",
-                  "priority": 0,
-                  "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-                },
-                "single_use": true,
-                "variants": []
-              },
-              "successful_landings": 0,
-              "attempted_landings": 0,
-              "failed_landings": 0,
-              "celestial_body": {
-                "response_mode": "normal",
-                "id": 1,
-                "name": "Earth",
-                "type": {
-                  "id": 1,
-                  "name": "Planet"
-                },
-                "diameter": 12742000.0,
-                "mass": 5.972168e+24,
-                "gravity": 9.80655,
-                "length_of_day": "1 00:00:00",
-                "atmosphere": true,
-                "image": {
-                  "id": 2040,
-                  "name": "Earth (Apollo 17)",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
-                  "credit": "NASA",
-                  "license": {
-                    "id": 4,
-                    "name": "NASA Image and Media Guidelines",
-                    "priority": 0,
-                    "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
-                "wiki_url": "https://en.wikipedia.org/wiki/Earth"
-              }
-            },
-            "type": {
-              "id": 4,
-              "name": "Parachute Landing",
-              "abbrev": "PCL",
-              "description": "Unpowered landing using parachute(s)."
-            }
-          },
-          "duration": null,
-          "turn_around_time": null,
-          "response_mode": "detailed",
-          "launch_crew": [],
-          "onboard_crew": [],
-          "landing_crew": [],
-          "docking_events": []
-        }
-      ],
-      "payloads": []
-    },
-    "mission": {
-      "id": 5941,
-      "name": "Gaganyaan-2",
-      "type": "Test Flight",
-      "description": "Second uncrewed orbital test flight of the Gaganyaan capsule.",
-      "image": null,
-      "orbit": {
-        "id": 8,
-        "name": "Low Earth Orbit",
-        "abbrev": "LEO",
-        "celestial_body": {
-          "response_mode": "list",
-          "id": 1,
-          "name": "Earth"
-        }
-      },
-      "agencies": [],
-      "info_urls": [],
-      "vid_urls": []
-    },
-    "pad": {
-      "id": 82,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/82/",
-      "active": true,
-      "agencies": [
-        {
-          "response_mode": "normal",
-          "id": 31,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
-          "name": "Indian Space Research Organization",
-          "abbrev": "ISRO",
-          "type": {
-            "id": 1,
-            "name": "Government"
-          },
-          "featured": true,
-          "country": [
-            {
-              "id": 9,
-              "name": "India",
-              "alpha_2_code": "IN",
-              "alpha_3_code": "IND",
-              "nationality_name": "Indian",
-              "nationality_name_composed": "Indo"
-            }
-          ],
-          "description": "The Indian Space Research Organisation (ISRO) is the space agency of the Government of India headquartered in the city of Bangalore. Its vision is to \"harness space technology for national development while pursuing space science research and planetary exploration.\"",
-          "administrator": "Chairman: V. Narayanan",
-          "founding_year": 1969,
-          "launchers": "PSLV | GSLV",
-          "spacecraft": "Gaganyaan",
-          "parent": null,
-          "image": {
-            "id": 14,
-            "name": "[AUTO] Indian Space Research Organization - image",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_image_20190215225409.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184615.jpeg",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "logo": {
-            "id": 141,
-            "name": "[AUTO] Indian Space Research Organization - logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_logo_20190215225409.png",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185007.png",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "social_logo": {
-            "id": 63,
-            "name": "[AUTO] Indian Space Research Organization - social_logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/indian2520space2520research2520organization_nation_20230624125733.jpg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184805.jpeg",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          }
-        }
-      ],
-      "name": "Satish Dhawan Space Centre Second Launch Pad",
-      "image": {
-        "id": 1992,
-        "name": "Second Launch Pad",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/second_launch_p_image_20240311093204.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/second_launch_p_image_thumbnail_20240311093204.jpeg",
-        "credit": "Indian Space Research Organisation",
-        "license": {
-          "id": 11,
-          "name": "Government Open Data License - India (GODL)",
-          "priority": 3,
-          "link": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "description": "The second launch pad was built between 1999 and 2003.  It became functional in 2005 and has since been used for various rockets. This launch pad supports missions by PSLV, GSLV, LVM3 rockets and is even envisioned for India's future crewed spaceflight.",
-      "info_url": null,
-      "wiki_url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre_Second_Launch_Pad",
-      "map_url": "https://www.google.com/maps?q=13.7199,80.2304",
-      "latitude": 13.7199,
-      "longitude": 80.2304,
-      "country": {
-        "id": 9,
-        "name": "India",
-        "alpha_2_code": "IN",
-        "alpha_3_code": "IND",
-        "nationality_name": "Indian",
-        "nationality_name_composed": "Indo"
-      },
-      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_82_20200803143602.jpg",
-      "total_launch_count": 34,
-      "orbital_launch_attempt_count": 33,
-      "fastest_turnaround": "P31DT31M",
-      "location": {
-        "response_mode": "normal",
-        "id": 14,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/14/",
-        "name": "Satish Dhawan Space Centre, India",
-        "celestial_body": {
-          "response_mode": "normal",
-          "id": 1,
-          "name": "Earth",
-          "type": {
-            "id": 1,
-            "name": "Planet"
-          },
-          "diameter": 12742000.0,
-          "mass": 5.972168e+24,
-          "gravity": 9.80655,
-          "length_of_day": "1 00:00:00",
-          "atmosphere": true,
-          "image": {
-            "id": 2040,
-            "name": "Earth (Apollo 17)",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
-            "credit": "NASA",
-            "license": {
-              "id": 4,
-              "name": "NASA Image and Media Guidelines",
-              "priority": 0,
-              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
-          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
-          "total_attempted_launches": 7707,
-          "successful_launches": 7149,
-          "failed_launches": 558,
-          "total_attempted_landings": 1406,
-          "successful_landings": 1356,
-          "failed_landings": 50
-        },
-        "active": true,
-        "country": {
-          "id": 9,
-          "name": "India",
-          "alpha_2_code": "IN",
-          "alpha_3_code": "IND",
-          "nationality_name": "Indian",
-          "nationality_name_composed": "Indo"
-        },
-        "description": "Satish Dhawan Space Centre – SDSC (formerly Sriharikota Range – SHAR) is the primary spaceport of the Indian Space Research Organisation (ISRO), located in Sriharikota, Andhra Pradesh.",
-        "image": {
-          "id": 2212,
-          "name": "Satish Dhawan Space Centre",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/satish_dhawan_s_image_20240919164153.png",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/satish_dhawan_s_image_thumbnail_20240919164154.png",
-          "credit": "ISRO",
-          "license": {
-            "id": 11,
-            "name": "Government Open Data License - India (GODL)",
-            "priority": 3,
-            "link": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_14_20200803142403.jpg",
-        "longitude": 80.23,
-        "latitude": 13.72,
-        "timezone_name": "Asia/Kolkata",
-        "total_launch_count": 106,
-        "total_landing_count": 0
-      }
-    },
-    "webcast_live": false,
-    "program": [
-      {
-        "response_mode": "normal",
-        "id": 21,
-        "url": "https://ll.thespacedevs.com/2.3.0/programs/21/",
-        "name": "Gaganyaan",
-        "image": {
-          "id": 1889,
-          "name": "[AUTO] Gaganyaan - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gaganyaan_program_20220120151540.jpg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194042.jpeg",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "info_url": "https://www.isro.gov.in/frequently-asked-questions/gaganyaan",
-        "wiki_url": "https://en.wikipedia.org/wiki/Gaganyaan",
-        "description": "Gaganyaan is India's first human spaceflight program.",
-        "agencies": [
-          {
-            "response_mode": "list",
-            "id": 31,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/31/",
-            "name": "Indian Space Research Organization",
-            "abbrev": "ISRO",
-            "type": {
-              "id": 1,
-              "name": "Government"
-            }
-          }
-        ],
-        "start_date": "2018-08-15T00:00:00Z",
-        "end_date": null,
-        "mission_patches": [],
-        "type": {
-          "id": 2,
-          "name": "Human Spaceflight"
-        }
-      }
-    ],
-    "orbital_launch_attempt_count": 7716,
-    "location_launch_attempt_count": 127,
-    "pad_launch_attempt_count": 45,
-    "agency_launch_attempt_count": 121,
-    "orbital_launch_attempt_count_year": 233,
-    "location_launch_attempt_count_year": 21,
-    "pad_launch_attempt_count_year": 11,
-    "agency_launch_attempt_count_year": 20,
-    "flightclub_url": null,
-    "updates": [
-      {
-        "id": 10913,
-        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-        "comment": "NET 2026.",
-        "info_url": "https://forum.nasaspaceflight.com/index.php?topic=61467.msg2684228#msg2684228",
-        "created_by": "Cosmic_Penguin",
-        "created_on": "2025-05-06T20:51:00Z"
-      },
-      {
-        "id": 7704,
-        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-        "comment": "NET 2025.",
-        "info_url": "https://www.business-standard.com/india-news/isro-to-have-second-trial-flight-of-unmanned-gaganyaan-mission-today-124042400356_1.html",
-        "created_by": "Cosmic_Penguin",
-        "created_on": "2024-06-02T09:19:34Z"
-      }
-    ],
-    "info_urls": [],
-    "vid_urls": [],
-    "timeline": [],
-    "pad_turnaround": "P275D",
     "mission_patches": []
   }
 ]
