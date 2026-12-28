@@ -186,6 +186,74 @@
     "last_updated": "2026-12-25T19:43:15Z"
   },
   {
+    "id": 1590,
+    "url": "https://ll.thespacedevs.com/2.3.0/events/1590/",
+    "name": "US EVA-104",
+    "info_urls": [
+      {
+        "priority": 10,
+        "source": "nasa.gov",
+        "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+        "description": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:23 p.m. EST after six hours and nine minutes.",
+        "feature_image": null,
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+        "type": {
+          "id": 1,
+          "name": "Official Page"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        }
+      }
+    ],
+    "vid_urls": [],
+    "image": {
+      "id": 1240,
+      "name": "US EVA Astronaut outside the ISS",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192124.jpeg",
+      "credit": "NASA",
+      "license": {
+        "id": 4,
+        "name": "NASA Image and Media Guidelines",
+        "priority": 0,
+        "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "single_use": false,
+      "variants": []
+    },
+    "date": "2026-12-29T12:30:00Z",
+    "slug": "us-eva-104",
+    "type": {
+      "id": 3,
+      "name": "EVA"
+    },
+    "description": "Two astronauts will perform the 3rd of 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will continue installing the spare pump module, including connecting the fluid connectors to the new pump module. The crew also will store the failed pump in its permanent storage location on the space station.",
+    "webcast_live": false,
+    "location": "International Space Station",
+    "date_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN",
+      "description": "The T-0 is accurate to the minute."
+    },
+    "response_mode": "normal",
+    "duration": null,
+    "updates": [
+      {
+        "id": 17204,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Added EVA.",
+        "info_url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-12-27T19:19:00Z"
+      }
+    ],
+    "last_updated": "2026-12-27T19:19:46Z"
+  },
+  {
     "id": 1587,
     "url": "https://ll.thespacedevs.com/2.3.0/events/1587/",
     "name": "Artemis III SLS Wet Dress Rehearsal Rollout",
@@ -301,6 +369,27 @@
     "vid_urls": [
       {
         "priority": 10,
+        "source": "youtube.com",
+        "publisher": "NASA",
+        "title": "U.S. Spacewalk 103",
+        "description": "Following our recent spacewalk on Thursday, Dec. 24, two astronauts will continue efforts to remove a failed pump module from the International Space Station. This will include efforts to finish uninstalling two of four quick disconnect fluid lines attached to the failed pump module on the station’s port truss structure.\n\nDuring the spacewalk, the duo will install a spare pump module and if time permits, store the failed pump in its permanent storage location on the space station.\n\nThis work will restore functionality to one of the space station’s two external cooling loops, which help regulate temperatures, after one of the loops shut down unexpectedly on Dec. 21. \n\nThe crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, ope...",
+        "feature_image": "https://i.ytimg.com/vi/HTJjdMPllkQ/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HTJjdMPllkQ",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-27T10:59:18Z",
+        "end_time": "2026-12-27T18:52:13Z",
+        "live": false
+      },
+      {
+        "priority": 11,
         "source": "plus.nasa.gov",
         "publisher": "NASA",
         "title": "U.S. Spacewalk 103",
@@ -317,7 +406,7 @@
           "code": "en"
         },
         "start_time": "2026-12-27T11:00:00Z",
-        "end_time": "2026-12-27T20:30:00Z",
+        "end_time": "2026-12-27T18:52:00Z",
         "live": false
       }
     ],
@@ -352,8 +441,16 @@
       "description": "The T-0 is accurate to the minute."
     },
     "response_mode": "normal",
-    "duration": null,
+    "duration": "PT9H30M",
     "updates": [
+      {
+        "id": 17200,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/ll2_profile_20230311134739.png",
+        "comment": "Official Webcast by NASA has started",
+        "info_url": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+        "created_by": "LL2",
+        "created_on": "2026-12-27T11:02:00Z"
+      },
       {
         "id": 17181,
         "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -371,7 +468,7 @@
         "created_on": "2026-12-22T22:41:00Z"
       }
     ],
-    "last_updated": "2026-12-26T03:50:25Z"
+    "last_updated": "2026-12-27T19:12:24Z"
   },
   {
     "id": 1585,
