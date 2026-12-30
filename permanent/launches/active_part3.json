@@ -1,5 +1,986 @@
 [
   {
+    "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
+    "name": "KAIROS | JSDF SDA Demonstration satellite",
+    "response_mode": "detailed",
+    "slug": "kairos-jsdf-sda-demonstration-satellite",
+    "launch_designator": null,
+    "status": {
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go",
+      "description": "Current T-0 confirmed by official or reliable sources."
+    },
+    "last_updated": "2026-11-24T11:40:25Z",
+    "net": "2027-01-22T06:00:00Z",
+    "net_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN",
+      "description": "The T-0 is accurate to the minute."
+    },
+    "window_end": "2027-01-22T06:20:00Z",
+    "window_start": "2027-01-22T06:00:00Z",
+    "image": {
+      "id": 1754,
+      "name": "[AUTO] KAIROS - image",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193657.jpeg",
+      "credit": null,
+      "license": {
+        "id": 1,
+        "name": "Unknown",
+        "priority": 9,
+        "link": null
+      },
+      "single_use": true,
+      "variants": []
+    },
+    "infographic": null,
+    "probability": null,
+    "weather_concerns": null,
+    "failreason": "",
+    "hashtag": null,
+    "launch_service_provider": {
+      "response_mode": "normal",
+      "id": 1083,
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
+      "name": "Space One",
+      "abbrev": "Space One",
+      "type": {
+        "id": 3,
+        "name": "Commercial"
+      },
+      "featured": false,
+      "country": [
+        {
+          "id": 28,
+          "name": "Japan",
+          "alpha_2_code": "JP",
+          "alpha_3_code": "JPN",
+          "nationality_name": "Japanese",
+          "nationality_name_composed": "Nippo"
+        }
+      ],
+      "description": "Space One is a private launch service provider founded in 2018 by Canon Electronics, IHI Aerospace, construction company Shimizu and the government-backed Development Bank of Japan. Their KAIROS launch vehicle is planned for use to launch small satellites",
+      "administrator": null,
+      "founding_year": 2018,
+      "launchers": "KAIROS",
+      "spacecraft": "",
+      "parent": null,
+      "image": null,
+      "logo": {
+        "id": 185,
+        "name": "[AUTO] Space One - logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space2520one_logo_20240216144545.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185136.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "social_logo": {
+        "id": 93,
+        "name": "[AUTO] Space One - social_logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space2520one_nation_20240216144545.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184847.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "total_launch_count": 3,
+      "consecutive_successful_launches": 0,
+      "successful_launches": 0,
+      "failed_launches": 3,
+      "pending_launches": 1,
+      "consecutive_successful_landings": 0,
+      "successful_landings": 0,
+      "failed_landings": 0,
+      "attempted_landings": 0,
+      "successful_landings_spacecraft": 0,
+      "failed_landings_spacecraft": 0,
+      "attempted_landings_spacecraft": 0,
+      "successful_landings_payload": 0,
+      "failed_landings_payload": 0,
+      "attempted_landings_payload": 0,
+      "info_url": "https://www.space-one.co.jp/",
+      "wiki_url": null,
+      "social_media_links": []
+    },
+    "rocket": {
+      "id": 9305,
+      "configuration": {
+        "response_mode": "detailed",
+        "id": 507,
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/507/",
+        "name": "KAIROS",
+        "families": [],
+        "full_name": "Kii-based Advanced & Instant ROcket System",
+        "variant": "",
+        "active": true,
+        "is_placeholder": false,
+        "manufacturer": {
+          "response_mode": "normal",
+          "id": 1083,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
+          "name": "Space One",
+          "abbrev": "Space One",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          },
+          "featured": false,
+          "country": [
+            {
+              "id": 28,
+              "name": "Japan",
+              "alpha_2_code": "JP",
+              "alpha_3_code": "JPN",
+              "nationality_name": "Japanese",
+              "nationality_name_composed": "Nippo"
+            }
+          ],
+          "description": "Space One is a private launch service provider founded in 2018 by Canon Electronics, IHI Aerospace, construction company Shimizu and the government-backed Development Bank of Japan. Their KAIROS launch vehicle is planned for use to launch small satellites",
+          "administrator": null,
+          "founding_year": 2018,
+          "launchers": "KAIROS",
+          "spacecraft": "",
+          "parent": null,
+          "image": null,
+          "logo": {
+            "id": 185,
+            "name": "[AUTO] Space One - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space2520one_logo_20240216144545.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185136.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 93,
+            "name": "[AUTO] Space One - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space2520one_nation_20240216144545.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184847.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 3,
+          "consecutive_successful_launches": 0,
+          "successful_launches": 0,
+          "failed_launches": 3,
+          "pending_launches": 1,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://www.space-one.co.jp/",
+          "wiki_url": null,
+          "social_media_links": []
+        },
+        "program": [],
+        "reusable": false,
+        "image": {
+          "id": 1754,
+          "name": "[AUTO] KAIROS - image",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193657.jpeg",
+          "credit": null,
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "info_url": "https://www.space-one.co.jp/",
+        "wiki_url": null,
+        "description": "4-stage all solid fuel small satellite launch vehicle from the Japanese company Space One, founded in 2018 by Canon Electronics, IHI Aerospace, construction company Shimizu and the government-backed Development Bank of Japan.",
+        "alias": "",
+        "min_stage": 4,
+        "max_stage": 4,
+        "length": 18.0,
+        "diameter": 1.35,
+        "maiden_flight": "2024-03-13",
+        "launch_cost": 9000000,
+        "launch_mass": null,
+        "leo_capacity": 250.0,
+        "gto_capacity": null,
+        "geo_capacity": null,
+        "sso_capacity": 150.0,
+        "to_thrust": null,
+        "apogee": null,
+        "total_launch_count": 3,
+        "consecutive_successful_launches": 0,
+        "successful_launches": 0,
+        "failed_launches": 3,
+        "pending_launches": 1,
+        "attempted_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "consecutive_successful_landings": 0,
+        "fastest_turnaround": "P279DT23H58M48S"
+      },
+      "launcher_stage": [],
+      "spacecraft_stage": [],
+      "payloads": []
+    },
+    "mission": {
+      "id": 7904,
+      "name": "JSDF SDA Demonstration satellite",
+      "type": "Space Situational Awareness",
+      "description": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+      "image": null,
+      "orbit": {
+        "id": 17,
+        "name": "Sun-Synchronous Orbit",
+        "abbrev": "SSO",
+        "celestial_body": {
+          "response_mode": "list",
+          "id": 1,
+          "name": "Earth"
+        }
+      },
+      "agencies": [],
+      "info_urls": [],
+      "vid_urls": []
+    },
+    "pad": {
+      "id": 220,
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/220/",
+      "active": true,
+      "agencies": [],
+      "name": "Space One Launch Pad",
+      "image": null,
+      "description": "",
+      "info_url": "https://www.space-one.co.jp/",
+      "wiki_url": null,
+      "map_url": null,
+      "latitude": 33.544224,
+      "longitude": 135.889502,
+      "country": {
+        "id": 28,
+        "name": "Japan",
+        "alpha_2_code": "JP",
+        "alpha_3_code": "JPN",
+        "nationality_name": "Japanese",
+        "nationality_name_composed": "Nippo"
+      },
+      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_space_one_launch_pad_20240126074332.jpg",
+      "total_launch_count": 3,
+      "orbital_launch_attempt_count": 3,
+      "fastest_turnaround": "P279DT23H58M48S",
+      "location": {
+        "response_mode": "normal",
+        "id": 166,
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/166/",
+        "name": "Spaceport Kii, Japan",
+        "celestial_body": {
+          "response_mode": "normal",
+          "id": 1,
+          "name": "Earth",
+          "type": {
+            "id": 1,
+            "name": "Planet"
+          },
+          "diameter": 12742000.0,
+          "mass": 5.972168e+24,
+          "gravity": 9.80655,
+          "length_of_day": "1 00:00:00",
+          "atmosphere": true,
+          "image": {
+            "id": 2040,
+            "name": "Earth (Apollo 17)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+            "credit": "NASA",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
+          "total_attempted_launches": 7711,
+          "successful_launches": 7153,
+          "failed_launches": 558,
+          "total_attempted_landings": 1407,
+          "successful_landings": 1357,
+          "failed_landings": 50
+        },
+        "active": true,
+        "country": {
+          "id": 28,
+          "name": "Japan",
+          "alpha_2_code": "JP",
+          "alpha_3_code": "JPN",
+          "nationality_name": "Japanese",
+          "nationality_name_composed": "Nippo"
+        },
+        "description": "Spaceport Kii is a commercial spaceport located in Kushimoto, Wakayama Prefecture in Japan.",
+        "image": {
+          "id": 2218,
+          "name": "KAIROS liftoff (maiden flight)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_liftoff__image_20240919170124.jpg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_liftoff__image_thumbnail_20240919170124.jpeg",
+          "credit": "Kyodo News",
+          "license": {
+            "id": 22,
+            "name": "Kyodo News Copyright",
+            "priority": 6,
+            "link": "https://english.kyodonews.net/copyright.html"
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_space_port_kii252c_japan_20240126073749.jpg",
+        "longitude": 135.8895,
+        "latitude": 33.5443,
+        "timezone_name": "Asia/Tokyo",
+        "total_launch_count": 3,
+        "total_landing_count": 0
+      }
+    },
+    "webcast_live": false,
+    "program": [],
+    "orbital_launch_attempt_count": 7488,
+    "location_launch_attempt_count": 4,
+    "pad_launch_attempt_count": 4,
+    "agency_launch_attempt_count": 4,
+    "orbital_launch_attempt_count_year": 5,
+    "location_launch_attempt_count_year": 1,
+    "pad_launch_attempt_count_year": 1,
+    "agency_launch_attempt_count_year": 1,
+    "flightclub_url": null,
+    "updates": [
+      {
+        "id": 16862,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "GO for launch. (see https://www.mod.go.jp/j/press/news/2026/11/24c.html for identity of payload)",
+        "info_url": "https://x.com/Kairos_SPACEONE/status/2125145040041525512",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-24T11:40:00Z"
+      },
+      {
+        "id": 16813,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Added launch.",
+        "info_url": "https://x.com/nhk_news/status/2123528503530504514",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-20T03:30:00Z"
+      }
+    ],
+    "info_urls": [],
+    "vid_urls": [],
+    "timeline": [],
+    "pad_turnaround": "P323DT3H50M",
+    "mission_patches": [
+      {
+        "id": 1309,
+        "name": "KAIROS Flight 3 Patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/kairos2520flig_mission_patch_20260228000942.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 1083,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
+          "name": "Space One",
+          "abbrev": "Space One",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
+  },
+  {
+    "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
+    "name": "Electron | Aspera",
+    "response_mode": "detailed",
+    "slug": "electron-aspera",
+    "launch_designator": null,
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD",
+      "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+    },
+    "last_updated": "2026-08-13T14:29:16Z",
+    "net": "2027-01-29T00:00:00Z",
+    "net_precision": {
+      "id": 5,
+      "name": "Day",
+      "abbrev": "DAY",
+      "description": "The T-0 is expected on the given day."
+    },
+    "window_end": "2027-01-29T00:00:00Z",
+    "window_start": "2027-01-29T00:00:00Z",
+    "image": {
+      "id": 1727,
+      "name": "[AUTO] Electron - image",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+      "credit": null,
+      "license": {
+        "id": 1,
+        "name": "Unknown",
+        "priority": 9,
+        "link": null
+      },
+      "single_use": true,
+      "variants": []
+    },
+    "infographic": null,
+    "probability": null,
+    "weather_concerns": null,
+    "failreason": "",
+    "hashtag": null,
+    "launch_service_provider": {
+      "response_mode": "normal",
+      "id": 147,
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+      "name": "Rocket Lab",
+      "abbrev": "RL",
+      "type": {
+        "id": 3,
+        "name": "Commercial"
+      },
+      "featured": true,
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ],
+      "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+      "administrator": "CEO: Peter Beck",
+      "founding_year": 2006,
+      "launchers": "Electron",
+      "spacecraft": "",
+      "parent": null,
+      "image": {
+        "id": 24,
+        "name": "[AUTO] Rocket Lab - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184649.jpeg",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "logo": {
+        "id": 176,
+        "name": "[AUTO] Rocket Lab - logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185115.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "social_logo": {
+        "id": 88,
+        "name": "[AUTO] Rocket Lab - social_logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184840.jpeg",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "total_launch_count": 105,
+      "consecutive_successful_launches": 64,
+      "successful_launches": 101,
+      "failed_launches": 4,
+      "pending_launches": 61,
+      "consecutive_successful_landings": 4,
+      "successful_landings": 7,
+      "failed_landings": 2,
+      "attempted_landings": 9,
+      "successful_landings_spacecraft": 0,
+      "failed_landings_spacecraft": 0,
+      "attempted_landings_spacecraft": 0,
+      "successful_landings_payload": 0,
+      "failed_landings_payload": 0,
+      "attempted_landings_payload": 0,
+      "info_url": "https://rocketlabcorp.com",
+      "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+      "social_media_links": []
+    },
+    "rocket": {
+      "id": 8615,
+      "configuration": {
+        "response_mode": "detailed",
+        "id": 26,
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/26/",
+        "name": "Electron",
+        "families": [],
+        "full_name": "Electron",
+        "variant": "",
+        "active": true,
+        "is_placeholder": false,
+        "manufacturer": {
+          "response_mode": "normal",
+          "id": 147,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+          "name": "Rocket Lab",
+          "abbrev": "RL",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          },
+          "featured": true,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+          "administrator": "CEO: Peter Beck",
+          "founding_year": 2006,
+          "launchers": "Electron",
+          "spacecraft": "",
+          "parent": null,
+          "image": {
+            "id": 24,
+            "name": "[AUTO] Rocket Lab - image",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184649.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "logo": {
+            "id": 176,
+            "name": "[AUTO] Rocket Lab - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185115.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 88,
+            "name": "[AUTO] Rocket Lab - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184840.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 105,
+          "consecutive_successful_launches": 64,
+          "successful_launches": 101,
+          "failed_launches": 4,
+          "pending_launches": 61,
+          "consecutive_successful_landings": 4,
+          "successful_landings": 7,
+          "failed_landings": 2,
+          "attempted_landings": 9,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://rocketlabcorp.com",
+          "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+          "social_media_links": []
+        },
+        "program": [],
+        "reusable": false,
+        "image": {
+          "id": 1727,
+          "name": "[AUTO] Electron - image",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+          "credit": null,
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "info_url": "https://www.rocketlabusa.com/electron/",
+        "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+        "description": "Electron is a two-stage orbital expendable launch vehicle (with an optional third stage) developed by the American aerospace company Rocket Lab. Electron is a small-lift launch vehicle designed to launch small satellites and cubesats to sun-synchronous orbit and low earth orbit. The Electron is the first orbital class rocket to use electric-pump-fed engines, powered by the 9 Rutherford engines on the first stage. It is also used as a suborbital testbed (called HASTE) for hypersonics research.",
+        "alias": "",
+        "min_stage": 2,
+        "max_stage": 3,
+        "length": 18.0,
+        "diameter": 1.2,
+        "maiden_flight": "2017-05-25",
+        "launch_cost": 6000000,
+        "launch_mass": 13.0,
+        "leo_capacity": 300.0,
+        "gto_capacity": null,
+        "geo_capacity": null,
+        "sso_capacity": 225.0,
+        "to_thrust": 162.0,
+        "apogee": null,
+        "total_launch_count": 105,
+        "consecutive_successful_launches": 64,
+        "successful_launches": 101,
+        "failed_launches": 4,
+        "pending_launches": 51,
+        "attempted_landings": 9,
+        "successful_landings": 7,
+        "failed_landings": 2,
+        "consecutive_successful_landings": 4,
+        "fastest_turnaround": "PT21H55M"
+      },
+      "launcher_stage": [],
+      "spacecraft_stage": [],
+      "payloads": []
+    },
+    "mission": {
+      "id": 7207,
+      "name": "Aspera",
+      "type": "Astrophysics",
+      "description": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
+      "image": null,
+      "orbit": {
+        "id": 8,
+        "name": "Low Earth Orbit",
+        "abbrev": "LEO",
+        "celestial_body": {
+          "response_mode": "list",
+          "id": 1,
+          "name": "Earth"
+        }
+      },
+      "agencies": [
+        {
+          "response_mode": "normal",
+          "id": 44,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+          "name": "National Aeronautics and Space Administration",
+          "abbrev": "NASA",
+          "type": {
+            "id": 1,
+            "name": "Government"
+          },
+          "featured": true,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "The National Aeronautics and Space Administration is an independent agency of the executive branch of the United States federal government responsible for the civilian space program, as well as aeronautics and aerospace research. NASA have many launch facilities but most are inactive. The most commonly used pad will be LC-39B at Kennedy Space Center in Florida.",
+          "administrator": "Administrator: Jared Isaacman",
+          "founding_year": 1958,
+          "launchers": "Space Shuttle | SLS",
+          "spacecraft": "Orion",
+          "parent": null,
+          "image": {
+            "id": 19,
+            "name": "[AUTO] National Aeronautics and Space Administration - image",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/national2520aeronautics2520and2520space2520administration_image_20190207032448.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184631.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "logo": {
+            "id": 161,
+            "name": "[AUTO] National Aeronautics and Space Administration - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/national2520aeronautics2520and2520space2520administration_logo_20190207032448.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185043.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 76,
+            "name": "[AUTO] National Aeronautics and Space Administration - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/national2520aeronautics2520and2520space2520administration_nation_20230803040809.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184823.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 142,
+          "consecutive_successful_launches": 12,
+          "successful_launches": 122,
+          "failed_launches": 20,
+          "pending_launches": 5,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 179,
+          "failed_landings_spacecraft": 2,
+          "attempted_landings_spacecraft": 181,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://www.nasa.gov",
+          "wiki_url": "https://en.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration",
+          "social_media_links": []
+        }
+      ],
+      "info_urls": [],
+      "vid_urls": []
+    },
+    "pad": {
+      "id": 210,
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/210/",
+      "active": true,
+      "agencies": [],
+      "name": "Unknown Pad",
+      "image": null,
+      "description": null,
+      "info_url": null,
+      "wiki_url": null,
+      "map_url": null,
+      "latitude": -39.260881,
+      "longitude": 177.865826,
+      "country": {
+        "id": 51,
+        "name": "New Zealand",
+        "alpha_2_code": "NZ",
+        "alpha_3_code": "NZL",
+        "nationality_name": "Kiwi",
+        "nationality_name_composed": "Kiwi"
+      },
+      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
+      "total_launch_count": 0,
+      "orbital_launch_attempt_count": 0,
+      "fastest_turnaround": null,
+      "location": {
+        "response_mode": "normal",
+        "id": 10,
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/10/",
+        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "celestial_body": {
+          "response_mode": "normal",
+          "id": 1,
+          "name": "Earth",
+          "type": {
+            "id": 1,
+            "name": "Planet"
+          },
+          "diameter": 12742000.0,
+          "mass": 5.972168e+24,
+          "gravity": 9.80655,
+          "length_of_day": "1 00:00:00",
+          "atmosphere": true,
+          "image": {
+            "id": 2040,
+            "name": "Earth (Apollo 17)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+            "credit": "NASA",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
+          "total_attempted_launches": 7711,
+          "successful_launches": 7153,
+          "failed_launches": 558,
+          "total_attempted_landings": 1407,
+          "successful_landings": 1357,
+          "failed_landings": 50
+        },
+        "active": true,
+        "country": {
+          "id": 51,
+          "name": "New Zealand",
+          "alpha_2_code": "NZ",
+          "alpha_3_code": "NZL",
+          "nationality_name": "Kiwi",
+          "nationality_name_composed": "Kiwi"
+        },
+        "description": "Rocket Lab Launch Complex 1 is a commercial spaceport located close to Ahuriri Point at the southern tip of Māhia Peninsula, on the east coast of New Zealand's North Island. It is owned and operated by private spaceflight company Rocket Lab and supports launches of the company's Electron rocket for small satellites. With the launch of Electron on 25 May 2017, it became the first private spaceport to host an orbital launch attempt, and the first site in New Zealand to host an orbital launch attempt. With the Electron launch of 21 January 2018, it became the first private spaceport to host a successful orbital launch.",
+        "image": {
+          "id": 2206,
+          "name": "Rocket Lab Launch Complex 1",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket_lab_laun_image_20240918164228.jpg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket_lab_laun_image_thumbnail_20240918164228.jpeg",
+          "credit": "Rocket Lab",
+          "license": {
+            "id": 7,
+            "name": "Rocket Lab Image Use Policy",
+            "priority": 3,
+            "link": "https://www.rocketlabusa.com/about/gallery/"
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
+        "longitude": 177.86586,
+        "latitude": -39.26085,
+        "timezone_name": "Pacific/Auckland",
+        "total_launch_count": 91,
+        "total_landing_count": 17
+      }
+    },
+    "webcast_live": false,
+    "program": [],
+    "orbital_launch_attempt_count": 7489,
+    "location_launch_attempt_count": 92,
+    "pad_launch_attempt_count": 1,
+    "agency_launch_attempt_count": 106,
+    "orbital_launch_attempt_count_year": 6,
+    "location_launch_attempt_count_year": 1,
+    "pad_launch_attempt_count_year": 1,
+    "agency_launch_attempt_count_year": 1,
+    "flightclub_url": null,
+    "updates": [
+      {
+        "id": 15818,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET January 29.",
+        "info_url": "https://apps.fcc.gov/els/GetAtt.html?id=408616&x=",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-08-13T14:29:00Z"
+      },
+      {
+        "id": 15452,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET late 2026.",
+        "info_url": "https://www.linkedin.com/posts/aafaquerk_mit-asperasmallsat-universityofarizona-ugcPost-7432425914027900929-OVif/",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-07-01T14:46:00Z"
+      },
+      {
+        "id": 12786,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET August 15.",
+        "info_url": "https://www.linkedin.com/posts/aafaquerk_aspera-smallsat-nasa-activity-7384334692940070912-jB5Z/",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2025-11-06T12:21:00Z"
+      },
+      {
+        "id": 10996,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Added launch.",
+        "info_url": "https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasa-astrophysics-science-mission-on-electron-to-study-galaxy-evolution/",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2025-05-15T03:41:00Z"
+      }
+    ],
+    "info_urls": [],
+    "vid_urls": [],
+    "timeline": [],
+    "pad_turnaround": "P0D",
+    "mission_patches": []
+  },
+  {
     "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
     "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
     "name": "Falcon 9 Block 5 | NROL-195",
@@ -118,7 +1099,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -305,7 +1286,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -499,7 +1480,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -773,7 +1754,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -1053,7 +2034,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -1417,14 +2398,14 @@
     },
     "webcast_live": false,
     "program": [],
-    "orbital_launch_attempt_count": 7496,
-    "location_launch_attempt_count": 941,
-    "pad_launch_attempt_count": 321,
-    "agency_launch_attempt_count": 766,
-    "orbital_launch_attempt_count_year": 13,
-    "location_launch_attempt_count_year": 2,
-    "pad_launch_attempt_count_year": 2,
-    "agency_launch_attempt_count_year": 5,
+    "orbital_launch_attempt_count": 7497,
+    "location_launch_attempt_count": 942,
+    "pad_launch_attempt_count": 322,
+    "agency_launch_attempt_count": 767,
+    "orbital_launch_attempt_count_year": 15,
+    "location_launch_attempt_count_year": 4,
+    "pad_launch_attempt_count_year": 4,
+    "agency_launch_attempt_count_year": 7,
     "flightclub_url": "https://flightclub.io/result?llId=56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
     "updates": [
       {
@@ -1463,7 +2444,7 @@
     "info_urls": [],
     "vid_urls": [],
     "timeline": [],
-    "pad_turnaround": "P28DT6H22M",
+    "pad_turnaround": "P18DT5H40M",
     "mission_patches": [
       {
         "id": 1057,
@@ -4759,7 +5740,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -4946,7 +5927,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -5140,7 +6121,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -5414,7 +6395,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -5694,7 +6675,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -6131,14 +7112,14 @@
         }
       }
     ],
-    "orbital_launch_attempt_count": 7496,
+    "orbital_launch_attempt_count": 7497,
     "location_launch_attempt_count": 1139,
     "pad_launch_attempt_count": 409,
-    "agency_launch_attempt_count": 766,
-    "orbital_launch_attempt_count_year": 13,
+    "agency_launch_attempt_count": 767,
+    "orbital_launch_attempt_count_year": 15,
     "location_launch_attempt_count_year": 3,
     "pad_launch_attempt_count_year": 2,
-    "agency_launch_attempt_count_year": 5,
+    "agency_launch_attempt_count_year": 7,
     "flightclub_url": null,
     "updates": [
       {
@@ -6283,7 +7264,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -6470,7 +7451,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -6664,7 +7645,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -7239,7 +8220,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -7639,14 +8620,14 @@
         }
       }
     ],
-    "orbital_launch_attempt_count": 7496,
+    "orbital_launch_attempt_count": 7497,
     "location_launch_attempt_count": 284,
     "pad_launch_attempt_count": 1,
-    "agency_launch_attempt_count": 766,
-    "orbital_launch_attempt_count_year": 13,
+    "agency_launch_attempt_count": 767,
+    "orbital_launch_attempt_count_year": 15,
     "location_launch_attempt_count_year": 1,
     "pad_launch_attempt_count_year": 1,
-    "agency_launch_attempt_count_year": 5,
+    "agency_launch_attempt_count_year": 7,
     "flightclub_url": null,
     "updates": [
       {
@@ -7810,7 +8791,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -7997,7 +8978,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -8191,7 +9172,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -8465,7 +9446,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -8745,7 +9726,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -9182,14 +10163,14 @@
         }
       }
     ],
-    "orbital_launch_attempt_count": 7496,
+    "orbital_launch_attempt_count": 7497,
     "location_launch_attempt_count": 1139,
     "pad_launch_attempt_count": 409,
-    "agency_launch_attempt_count": 766,
-    "orbital_launch_attempt_count_year": 13,
+    "agency_launch_attempt_count": 767,
+    "orbital_launch_attempt_count_year": 15,
     "location_launch_attempt_count_year": 3,
     "pad_launch_attempt_count_year": 2,
-    "agency_launch_attempt_count_year": 5,
+    "agency_launch_attempt_count_year": 7,
     "flightclub_url": null,
     "updates": [
       {
@@ -9217,7 +10198,7 @@
   },
   {
     "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json",
     "name": "Epsilon S | Demo Flight",
     "response_mode": "detailed",
     "slug": "epsilon-s-demo-flight",
@@ -9261,7 +10242,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 37,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
       "name": "Japan Aerospace Exploration Agency",
       "abbrev": "JAXA",
       "type": {
@@ -9354,7 +10335,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 115,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/115/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/115/?format=json",
         "name": "Epsilon S",
         "families": [
           {
@@ -9365,7 +10346,7 @@
               {
                 "response_mode": "normal",
                 "id": 37,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
                 "name": "Japan Aerospace Exploration Agency",
                 "abbrev": "JAXA",
                 "type": {
@@ -9476,7 +10457,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 37,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
           "name": "Japan Aerospace Exploration Agency",
           "abbrev": "JAXA",
           "type": {
@@ -9635,13 +10616,13 @@
     },
     "pad": {
       "id": 47,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/47/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/47/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 37,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/37/?format=json",
           "name": "Japan Aerospace Exploration Agency",
           "abbrev": "JAXA",
           "type": {
@@ -9735,7 +10716,7 @@
       "location": {
         "response_mode": "normal",
         "id": 24,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/24/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/24/?format=json",
         "name": "Uchinoura Space Center, Japan",
         "celestial_body": {
           "response_mode": "normal",
@@ -9868,7 +10849,7 @@
   },
   {
     "id": "d1a3807e-f304-467c-a095-e08b86924347",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json",
     "name": "Firefly Alpha Block 2 | QuickSounder",
     "response_mode": "detailed",
     "slug": "firefly-alpha-block-2-quicksounder",
@@ -9912,7 +10893,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 265,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
       "name": "Firefly Aerospace",
       "abbrev": "FA",
       "type": {
@@ -9991,7 +10972,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 551,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/551/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/551/?format=json",
         "name": "Firefly Alpha Block 2",
         "families": [
           {
@@ -10002,7 +10983,7 @@
               {
                 "response_mode": "normal",
                 "id": 265,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
                 "name": "Firefly Aerospace",
                 "abbrev": "FA",
                 "type": {
@@ -10099,7 +11080,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 265,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/265/?format=json",
           "name": "Firefly Aerospace",
           "abbrev": "FA",
           "type": {
@@ -10242,7 +11223,7 @@
         {
           "response_mode": "normal",
           "id": 210,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/210/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/210/?format=json",
           "name": "National Oceanic and Atmospheric Administration",
           "abbrev": "NOAA",
           "type": {
@@ -10322,7 +11303,7 @@
     },
     "pad": {
       "id": 39,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/39/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/39/?format=json",
       "active": true,
       "agencies": [],
       "name": "Space Launch Complex 2W",
@@ -10362,7 +11343,7 @@
       "location": {
         "response_mode": "normal",
         "id": 11,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=json",
         "name": "Vandenberg SFB, CA, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -11261,7 +12242,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -11448,7 +12429,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -11642,7 +12623,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -12598,7 +13579,7 @@
   },
   {
     "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/?format=json",
     "name": "New Glenn | Raven-1",
     "response_mode": "detailed",
     "slug": "new-glenn-raven-1",
@@ -12642,7 +13623,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 141,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
       "name": "Blue Origin",
       "abbrev": "BO",
       "type": {
@@ -12735,7 +13716,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 138,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/138/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/138/?format=json",
         "name": "New Glenn",
         "families": [
           {
@@ -12746,7 +13727,7 @@
               {
                 "response_mode": "normal",
                 "id": 141,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
                 "name": "Blue Origin",
                 "abbrev": "BO",
                 "type": {
@@ -12857,7 +13838,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 141,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
           "name": "Blue Origin",
           "abbrev": "BO",
           "type": {
@@ -12999,7 +13980,7 @@
           "launcher": {
             "response_mode": "normal",
             "id": 152,
-            "url": "https://ll.thespacedevs.com/2.3.0/launchers/152/",
+            "url": "https://ll.thespacedevs.com/2.3.0/launchers/152/?format=json",
             "flight_proven": false,
             "serial_number": "Unknown NG",
             "is_placeholder": true,
@@ -13059,7 +14040,7 @@
         {
           "response_mode": "normal",
           "id": 141,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
           "name": "Blue Origin",
           "abbrev": "BO",
           "type": {
@@ -13153,13 +14134,13 @@
     },
     "pad": {
       "id": 121,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/121/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/121/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 141,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/141/?format=json",
           "name": "Blue Origin",
           "abbrev": "BO",
           "type": {
@@ -13253,7 +14234,7 @@
       "location": {
         "response_mode": "normal",
         "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
         "name": "Cape Canaveral SFS, FL, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -13495,7 +14476,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -13682,7 +14663,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -13876,7 +14857,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -14150,7 +15131,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -14430,7 +15411,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -14752,7 +15733,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -14939,7 +15920,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -15133,7 +16114,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -15407,7 +16388,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -15687,7 +16668,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -15836,7 +16817,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -17818,7 +18799,7 @@
   },
   {
     "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/?format=json",
     "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
     "response_mode": "detailed",
     "slug": "falcon-9-block-5-globalstar-2-r-mission-2-x-9",
@@ -17862,7 +18843,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 121,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
       "name": "SpaceX",
       "abbrev": "SpX",
       "type": {
@@ -17935,7 +18916,7 @@
       "consecutive_successful_launches": 245,
       "successful_launches": 745,
       "failed_launches": 15,
-      "pending_launches": 136,
+      "pending_launches": 137,
       "consecutive_successful_landings": 14,
       "successful_landings": 704,
       "failed_landings": 30,
@@ -18038,7 +19019,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 164,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=json",
         "name": "Falcon 9",
         "families": [
           {
@@ -18049,7 +19030,7 @@
               {
                 "response_mode": "normal",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18122,7 +19103,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -18243,7 +19224,7 @@
               {
                 "response_mode": "normal",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18316,7 +19297,7 @@
                 "consecutive_successful_launches": 245,
                 "successful_launches": 745,
                 "failed_launches": 15,
-                "pending_launches": 136,
+                "pending_launches": 137,
                 "consecutive_successful_landings": 14,
                 "successful_landings": 704,
                 "failed_landings": 30,
@@ -18423,7 +19404,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -18517,7 +19498,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -18590,7 +19571,7 @@
           "consecutive_successful_launches": 245,
           "successful_launches": 745,
           "failed_launches": 15,
-          "pending_launches": 136,
+          "pending_launches": 137,
           "consecutive_successful_landings": 14,
           "successful_landings": 704,
           "failed_landings": 30,
@@ -18692,7 +19673,7 @@
           {
             "response_mode": "normal",
             "id": 5,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+            "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=json",
             "name": "Commercial Crew Program",
             "image": {
               "id": 1869,
@@ -18716,7 +19697,7 @@
               {
                 "response_mode": "list",
                 "id": 80,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=json",
                 "name": "Boeing",
                 "abbrev": "BA",
                 "type": {
@@ -18727,7 +19708,7 @@
               {
                 "response_mode": "list",
                 "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
                 "name": "National Aeronautics and Space Administration",
                 "abbrev": "NASA",
                 "type": {
@@ -18738,7 +19719,7 @@
               {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18758,7 +19739,7 @@
           {
             "response_mode": "normal",
             "id": 11,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+            "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=json",
             "name": "Commercial Resupply Services",
             "image": {
               "id": 1878,
@@ -18782,7 +19763,7 @@
               {
                 "response_mode": "list",
                 "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
                 "name": "National Aeronautics and Space Administration",
                 "abbrev": "NASA",
                 "type": {
@@ -18793,7 +19774,7 @@
               {
                 "response_mode": "list",
                 "id": 257,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=json",
                 "name": "Northrop Grumman Space Systems",
                 "abbrev": "NGSS",
                 "type": {
@@ -18804,7 +19785,7 @@
               {
                 "response_mode": "list",
                 "id": 1020,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=json",
                 "name": "Sierra Nevada Corporation",
                 "abbrev": "SNC",
                 "type": {
@@ -18815,7 +19796,7 @@
               {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18870,7 +19851,7 @@
         "consecutive_successful_launches": 361,
         "successful_launches": 658,
         "failed_launches": 1,
-        "pending_launches": 120,
+        "pending_launches": 121,
         "attempted_landings": 649,
         "successful_landings": 644,
         "failed_landings": 5,
@@ -18886,7 +19867,7 @@
           "launcher": {
             "response_mode": "normal",
             "id": 106,
-            "url": "https://ll.thespacedevs.com/2.3.0/launchers/106/",
+            "url": "https://ll.thespacedevs.com/2.3.0/launchers/106/?format=json",
             "flight_proven": false,
             "serial_number": "Unknown F9",
             "is_placeholder": true,
@@ -18921,7 +19902,7 @@
           "turn_around_time": null,
           "landing": {
             "id": 1858,
-            "url": "https://ll.thespacedevs.com/2.3.0/landings/1858/",
+            "url": "https://ll.thespacedevs.com/2.3.0/landings/1858/?format=json",
             "attempt": true,
             "success": null,
             "description": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
@@ -19018,7 +19999,7 @@
         {
           "response_mode": "normal",
           "id": 204,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/204/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/204/?format=json",
           "name": "Globalstar",
           "abbrev": "GSAT",
           "type": {
@@ -19070,13 +20051,13 @@
     },
     "pad": {
       "id": 80,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/80/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/80/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -19184,7 +20165,7 @@
       "location": {
         "response_mode": "normal",
         "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
         "name": "Cape Canaveral SFS, FL, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -20634,1431 +21615,6 @@
     "vid_urls": [],
     "timeline": [],
     "pad_turnaround": "P206DT3H48M",
-    "mission_patches": []
-  },
-  {
-    "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/?format=json",
-    "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-    "response_mode": "detailed",
-    "slug": "falcon-9-block-5-bluebird-14-16-block-2-9-11",
-    "launch_designator": null,
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD",
-      "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-    },
-    "last_updated": "2026-11-29T17:21:43Z",
-    "net": "2027-03-31T00:00:00Z",
-    "net_precision": {
-      "id": 8,
-      "name": "Quarter 1",
-      "abbrev": "Q1",
-      "description": "The T-0 is expected in the first quarter of the given year."
-    },
-    "window_end": "2027-03-31T00:00:00Z",
-    "window_start": "2027-03-31T00:00:00Z",
-    "image": {
-      "id": 2210,
-      "name": "F9 on SLC-40 (BlueBird 1)",
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_20240919072420.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_thumbnail_20240919072420.jpeg",
-      "credit": "SpaceX",
-      "license": {
-        "id": 1,
-        "name": "Unknown",
-        "priority": 9,
-        "link": null
-      },
-      "single_use": true,
-      "variants": []
-    },
-    "infographic": null,
-    "probability": null,
-    "weather_concerns": null,
-    "failreason": "",
-    "hashtag": null,
-    "launch_service_provider": {
-      "response_mode": "normal",
-      "id": 121,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "type": {
-        "id": 3,
-        "name": "Commercial"
-      },
-      "featured": true,
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ],
-      "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-      "administrator": "CEO: Elon Musk",
-      "founding_year": 2002,
-      "launchers": "Falcon | Starship",
-      "spacecraft": "Dragon",
-      "parent": null,
-      "image": {
-        "id": 1736,
-        "name": "Falcon 9 liftoff from LC-39A",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-        "credit": "SpaceX",
-        "license": {
-          "id": 5,
-          "name": "CC BY-NC 2.0",
-          "priority": 1,
-          "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-        },
-        "single_use": false,
-        "variants": []
-      },
-      "logo": {
-        "id": 186,
-        "name": "SpaceX logo",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-        "credit": "SpaceX",
-        "license": {
-          "id": 5,
-          "name": "CC BY-NC 2.0",
-          "priority": 1,
-          "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "social_logo": {
-        "id": 94,
-        "name": "SpaceX social logo",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-        "credit": "SpaceX",
-        "license": {
-          "id": 5,
-          "name": "CC BY-NC 2.0",
-          "priority": 1,
-          "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-        },
-        "single_use": true,
-        "variants": []
-      },
-      "total_launch_count": 760,
-      "consecutive_successful_launches": 245,
-      "successful_launches": 745,
-      "failed_launches": 15,
-      "pending_launches": 136,
-      "consecutive_successful_landings": 14,
-      "successful_landings": 704,
-      "failed_landings": 30,
-      "attempted_landings": 733,
-      "successful_landings_spacecraft": 68,
-      "failed_landings_spacecraft": 3,
-      "attempted_landings_spacecraft": 71,
-      "successful_landings_payload": 1,
-      "failed_landings_payload": 0,
-      "attempted_landings_payload": 1,
-      "info_url": "https://www.spacex.com/",
-      "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-      "social_media_links": [
-        {
-          "id": 427,
-          "social_media": {
-            "id": 3,
-            "name": "Homepage",
-            "url": null,
-            "logo": null
-          },
-          "url": "https://www.spacex.com/"
-        },
-        {
-          "id": 428,
-          "social_media": {
-            "id": 1,
-            "name": "X",
-            "url": "https://x.com",
-            "logo": {
-              "id": 2320,
-              "name": "X logo",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_20250211191027.jpg",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_thumbnail_20250211191027.jpeg",
-              "credit": "X",
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            }
-          },
-          "url": "https://x.com/spacex/"
-        },
-        {
-          "id": 429,
-          "social_media": {
-            "id": 6,
-            "name": "Youtube",
-            "url": "https://www.youtube.com/",
-            "logo": {
-              "id": 2356,
-              "name": "YouTube logo",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_20250321073112.png",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_thumbnail_20250321073112.png",
-              "credit": "YouTube",
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            }
-          },
-          "url": "https://www.youtube.com/@spacex"
-        },
-        {
-          "id": 430,
-          "social_media": {
-            "id": 4,
-            "name": "LinkedIn",
-            "url": "https://www.linkedin.com/",
-            "logo": {
-              "id": 2321,
-              "name": "LinkedIn logo",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_20250211191111.png",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_thumbnail_20250211191112.png",
-              "credit": "LinkedIn",
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            }
-          },
-          "url": "https://www.linkedin.com/company/spacex/"
-        }
-      ]
-    },
-    "rocket": {
-      "id": 9275,
-      "configuration": {
-        "response_mode": "detailed",
-        "id": 164,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=json",
-        "name": "Falcon 9",
-        "families": [
-          {
-            "response_mode": "detailed",
-            "id": 1,
-            "name": "Falcon",
-            "manufacturer": [
-              {
-                "response_mode": "normal",
-                "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-                "name": "SpaceX",
-                "abbrev": "SpX",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                },
-                "featured": true,
-                "country": [
-                  {
-                    "id": 2,
-                    "name": "United States of America",
-                    "alpha_2_code": "US",
-                    "alpha_3_code": "USA",
-                    "nationality_name": "American",
-                    "nationality_name_composed": "Americano"
-                  }
-                ],
-                "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-                "administrator": "CEO: Elon Musk",
-                "founding_year": 2002,
-                "launchers": "Falcon | Starship",
-                "spacecraft": "Dragon",
-                "parent": null,
-                "image": {
-                  "id": 1736,
-                  "name": "Falcon 9 liftoff from LC-39A",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": false,
-                  "variants": []
-                },
-                "logo": {
-                  "id": 186,
-                  "name": "SpaceX logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "social_logo": {
-                  "id": 94,
-                  "name": "SpaceX social logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "total_launch_count": 760,
-                "consecutive_successful_launches": 245,
-                "successful_launches": 745,
-                "failed_launches": 15,
-                "pending_launches": 136,
-                "consecutive_successful_landings": 14,
-                "successful_landings": 704,
-                "failed_landings": 30,
-                "attempted_landings": 733,
-                "successful_landings_spacecraft": 68,
-                "failed_landings_spacecraft": 3,
-                "attempted_landings_spacecraft": 71,
-                "successful_landings_payload": 1,
-                "failed_landings_payload": 0,
-                "attempted_landings_payload": 1,
-                "info_url": "https://www.spacex.com/",
-                "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-                "social_media_links": [
-                  {
-                    "id": 427,
-                    "social_media": {
-                      "id": 3,
-                      "name": "Homepage",
-                      "url": null,
-                      "logo": null
-                    },
-                    "url": "https://www.spacex.com/"
-                  },
-                  {
-                    "id": 428,
-                    "social_media": {
-                      "id": 1,
-                      "name": "X",
-                      "url": "https://x.com",
-                      "logo": {
-                        "id": 2320,
-                        "name": "X logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_20250211191027.jpg",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_thumbnail_20250211191027.jpeg",
-                        "credit": "X",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://x.com/spacex/"
-                  },
-                  {
-                    "id": 429,
-                    "social_media": {
-                      "id": 6,
-                      "name": "Youtube",
-                      "url": "https://www.youtube.com/",
-                      "logo": {
-                        "id": 2356,
-                        "name": "YouTube logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_20250321073112.png",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_thumbnail_20250321073112.png",
-                        "credit": "YouTube",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://www.youtube.com/@spacex"
-                  },
-                  {
-                    "id": 430,
-                    "social_media": {
-                      "id": 4,
-                      "name": "LinkedIn",
-                      "url": "https://www.linkedin.com/",
-                      "logo": {
-                        "id": 2321,
-                        "name": "LinkedIn logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_20250211191111.png",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_thumbnail_20250211191112.png",
-                        "credit": "LinkedIn",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://www.linkedin.com/company/spacex/"
-                  }
-                ]
-              }
-            ],
-            "parent": null,
-            "description": "Family of two-stage partially reusable orbital launch vehicles developed by SpaceX.",
-            "active": true,
-            "maiden_flight": "2006-03-24",
-            "total_launch_count": 735,
-            "consecutive_successful_launches": 365,
-            "successful_launches": 728,
-            "failed_launches": 7,
-            "pending_launches": 132,
-            "attempted_landings": 709,
-            "successful_landings": 691,
-            "failed_landings": 19,
-            "consecutive_successful_landings": 350
-          },
-          {
-            "response_mode": "detailed",
-            "id": 176,
-            "name": "Falcon 9",
-            "manufacturer": [
-              {
-                "response_mode": "normal",
-                "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-                "name": "SpaceX",
-                "abbrev": "SpX",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                },
-                "featured": true,
-                "country": [
-                  {
-                    "id": 2,
-                    "name": "United States of America",
-                    "alpha_2_code": "US",
-                    "alpha_3_code": "USA",
-                    "nationality_name": "American",
-                    "nationality_name_composed": "Americano"
-                  }
-                ],
-                "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-                "administrator": "CEO: Elon Musk",
-                "founding_year": 2002,
-                "launchers": "Falcon | Starship",
-                "spacecraft": "Dragon",
-                "parent": null,
-                "image": {
-                  "id": 1736,
-                  "name": "Falcon 9 liftoff from LC-39A",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": false,
-                  "variants": []
-                },
-                "logo": {
-                  "id": 186,
-                  "name": "SpaceX logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "social_logo": {
-                  "id": 94,
-                  "name": "SpaceX social logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-                  "credit": "SpaceX",
-                  "license": {
-                    "id": 5,
-                    "name": "CC BY-NC 2.0",
-                    "priority": 1,
-                    "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "total_launch_count": 760,
-                "consecutive_successful_launches": 245,
-                "successful_launches": 745,
-                "failed_launches": 15,
-                "pending_launches": 136,
-                "consecutive_successful_landings": 14,
-                "successful_landings": 704,
-                "failed_landings": 30,
-                "attempted_landings": 733,
-                "successful_landings_spacecraft": 68,
-                "failed_landings_spacecraft": 3,
-                "attempted_landings_spacecraft": 71,
-                "successful_landings_payload": 1,
-                "failed_landings_payload": 0,
-                "attempted_landings_payload": 1,
-                "info_url": "https://www.spacex.com/",
-                "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-                "social_media_links": [
-                  {
-                    "id": 427,
-                    "social_media": {
-                      "id": 3,
-                      "name": "Homepage",
-                      "url": null,
-                      "logo": null
-                    },
-                    "url": "https://www.spacex.com/"
-                  },
-                  {
-                    "id": 428,
-                    "social_media": {
-                      "id": 1,
-                      "name": "X",
-                      "url": "https://x.com",
-                      "logo": {
-                        "id": 2320,
-                        "name": "X logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_20250211191027.jpg",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_thumbnail_20250211191027.jpeg",
-                        "credit": "X",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://x.com/spacex/"
-                  },
-                  {
-                    "id": 429,
-                    "social_media": {
-                      "id": 6,
-                      "name": "Youtube",
-                      "url": "https://www.youtube.com/",
-                      "logo": {
-                        "id": 2356,
-                        "name": "YouTube logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_20250321073112.png",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_thumbnail_20250321073112.png",
-                        "credit": "YouTube",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://www.youtube.com/@spacex"
-                  },
-                  {
-                    "id": 430,
-                    "social_media": {
-                      "id": 4,
-                      "name": "LinkedIn",
-                      "url": "https://www.linkedin.com/",
-                      "logo": {
-                        "id": 2321,
-                        "name": "LinkedIn logo",
-                        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_20250211191111.png",
-                        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_thumbnail_20250211191112.png",
-                        "credit": "LinkedIn",
-                        "license": {
-                          "id": 1,
-                          "name": "Unknown",
-                          "priority": 9,
-                          "link": null
-                        },
-                        "single_use": true,
-                        "variants": []
-                      }
-                    },
-                    "url": "https://www.linkedin.com/company/spacex/"
-                  }
-                ]
-              }
-            ],
-            "parent": {
-              "response_mode": "normal",
-              "id": 1,
-              "name": "Falcon",
-              "manufacturer": [
-                {
-                  "response_mode": "normal",
-                  "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-                  "name": "SpaceX",
-                  "abbrev": "SpX",
-                  "type": {
-                    "id": 3,
-                    "name": "Commercial"
-                  },
-                  "featured": true,
-                  "country": [
-                    {
-                      "id": 2,
-                      "name": "United States of America",
-                      "alpha_2_code": "US",
-                      "alpha_3_code": "USA",
-                      "nationality_name": "American",
-                      "nationality_name_composed": "Americano"
-                    }
-                  ],
-                  "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-                  "administrator": "CEO: Elon Musk",
-                  "founding_year": 2002,
-                  "launchers": "Falcon | Starship",
-                  "spacecraft": "Dragon",
-                  "parent": null,
-                  "image": {
-                    "id": 1736,
-                    "name": "Falcon 9 liftoff from LC-39A",
-                    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-                    "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-                    "credit": "SpaceX",
-                    "license": {
-                      "id": 5,
-                      "name": "CC BY-NC 2.0",
-                      "priority": 1,
-                      "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                    },
-                    "single_use": false,
-                    "variants": []
-                  },
-                  "logo": {
-                    "id": 186,
-                    "name": "SpaceX logo",
-                    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-                    "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-                    "credit": "SpaceX",
-                    "license": {
-                      "id": 5,
-                      "name": "CC BY-NC 2.0",
-                      "priority": 1,
-                      "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                    },
-                    "single_use": true,
-                    "variants": []
-                  },
-                  "social_logo": {
-                    "id": 94,
-                    "name": "SpaceX social logo",
-                    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-                    "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-                    "credit": "SpaceX",
-                    "license": {
-                      "id": 5,
-                      "name": "CC BY-NC 2.0",
-                      "priority": 1,
-                      "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                    },
-                    "single_use": true,
-                    "variants": []
-                  }
-                }
-              ],
-              "parent": null
-            },
-            "description": "",
-            "active": true,
-            "maiden_flight": "2010-06-04",
-            "total_launch_count": 716,
-            "consecutive_successful_launches": 361,
-            "successful_launches": 712,
-            "failed_launches": 4,
-            "pending_launches": 120,
-            "attempted_landings": 680,
-            "successful_landings": 666,
-            "failed_landings": 15,
-            "consecutive_successful_landings": 344
-          }
-        ],
-        "full_name": "Falcon 9 Block 5",
-        "variant": "Block 5",
-        "active": true,
-        "is_placeholder": false,
-        "manufacturer": {
-          "response_mode": "normal",
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-          "name": "SpaceX",
-          "abbrev": "SpX",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          },
-          "featured": true,
-          "country": [
-            {
-              "id": 2,
-              "name": "United States of America",
-              "alpha_2_code": "US",
-              "alpha_3_code": "USA",
-              "nationality_name": "American",
-              "nationality_name_composed": "Americano"
-            }
-          ],
-          "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-          "administrator": "CEO: Elon Musk",
-          "founding_year": 2002,
-          "launchers": "Falcon | Starship",
-          "spacecraft": "Dragon",
-          "parent": null,
-          "image": {
-            "id": 1736,
-            "name": "Falcon 9 liftoff from LC-39A",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": false,
-            "variants": []
-          },
-          "logo": {
-            "id": 186,
-            "name": "SpaceX logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "social_logo": {
-            "id": 94,
-            "name": "SpaceX social logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "total_launch_count": 760,
-          "consecutive_successful_launches": 245,
-          "successful_launches": 745,
-          "failed_launches": 15,
-          "pending_launches": 136,
-          "consecutive_successful_landings": 14,
-          "successful_landings": 704,
-          "failed_landings": 30,
-          "attempted_landings": 733,
-          "successful_landings_spacecraft": 68,
-          "failed_landings_spacecraft": 3,
-          "attempted_landings_spacecraft": 71,
-          "successful_landings_payload": 1,
-          "failed_landings_payload": 0,
-          "attempted_landings_payload": 1,
-          "info_url": "https://www.spacex.com/",
-          "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-          "social_media_links": [
-            {
-              "id": 427,
-              "social_media": {
-                "id": 3,
-                "name": "Homepage",
-                "url": null,
-                "logo": null
-              },
-              "url": "https://www.spacex.com/"
-            },
-            {
-              "id": 428,
-              "social_media": {
-                "id": 1,
-                "name": "X",
-                "url": "https://x.com",
-                "logo": {
-                  "id": 2320,
-                  "name": "X logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_20250211191027.jpg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/x_logo_image_thumbnail_20250211191027.jpeg",
-                  "credit": "X",
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                }
-              },
-              "url": "https://x.com/spacex/"
-            },
-            {
-              "id": 429,
-              "social_media": {
-                "id": 6,
-                "name": "Youtube",
-                "url": "https://www.youtube.com/",
-                "logo": {
-                  "id": 2356,
-                  "name": "YouTube logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_20250321073112.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/youtube_logo_image_thumbnail_20250321073112.png",
-                  "credit": "YouTube",
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                }
-              },
-              "url": "https://www.youtube.com/@spacex"
-            },
-            {
-              "id": 430,
-              "social_media": {
-                "id": 4,
-                "name": "LinkedIn",
-                "url": "https://www.linkedin.com/",
-                "logo": {
-                  "id": 2321,
-                  "name": "LinkedIn logo",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_20250211191111.png",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/linkedin_logo_image_thumbnail_20250211191112.png",
-                  "credit": "LinkedIn",
-                  "license": {
-                    "id": 1,
-                    "name": "Unknown",
-                    "priority": 9,
-                    "link": null
-                  },
-                  "single_use": true,
-                  "variants": []
-                }
-              },
-              "url": "https://www.linkedin.com/company/spacex/"
-            }
-          ]
-        },
-        "program": [
-          {
-            "response_mode": "normal",
-            "id": 5,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=json",
-            "name": "Commercial Crew Program",
-            "image": {
-              "id": 1869,
-              "name": "Commercial Crew Program logo",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20200820201209.png",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194004.png",
-              "credit": "NASA",
-              "license": {
-                "id": 4,
-                "name": "NASA Image and Media Guidelines",
-                "priority": 0,
-                "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-              },
-              "single_use": true,
-              "variants": []
-            },
-            "info_url": "https://www.nasa.gov/exploration/commercial/crew/index.html",
-            "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Crew_Program",
-            "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
-            "agencies": [
-              {
-                "response_mode": "list",
-                "id": 80,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=json",
-                "name": "Boeing",
-                "abbrev": "BA",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                }
-              },
-              {
-                "response_mode": "list",
-                "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
-                "name": "National Aeronautics and Space Administration",
-                "abbrev": "NASA",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                }
-              },
-              {
-                "response_mode": "list",
-                "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-                "name": "SpaceX",
-                "abbrev": "SpX",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                }
-              }
-            ],
-            "start_date": "2011-04-18T00:00:00Z",
-            "end_date": null,
-            "mission_patches": [],
-            "type": {
-              "id": 2,
-              "name": "Human Spaceflight"
-            }
-          },
-          {
-            "response_mode": "normal",
-            "id": 11,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=json",
-            "name": "Commercial Resupply Services",
-            "image": {
-              "id": 1878,
-              "name": "[AUTO] Commercial Resupply Services - image",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20201129212219.png",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194021.png",
-              "credit": null,
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            },
-            "info_url": null,
-            "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Resupply_Services#Commercial_Resupply_Services",
-            "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
-            "agencies": [
-              {
-                "response_mode": "list",
-                "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
-                "name": "National Aeronautics and Space Administration",
-                "abbrev": "NASA",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                }
-              },
-              {
-                "response_mode": "list",
-                "id": 257,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=json",
-                "name": "Northrop Grumman Space Systems",
-                "abbrev": "NGSS",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                }
-              },
-              {
-                "response_mode": "list",
-                "id": 1020,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=json",
-                "name": "Sierra Nevada Corporation",
-                "abbrev": "SNC",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                }
-              },
-              {
-                "response_mode": "list",
-                "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-                "name": "SpaceX",
-                "abbrev": "SpX",
-                "type": {
-                  "id": 3,
-                  "name": "Commercial"
-                }
-              }
-            ],
-            "start_date": "2008-12-23T00:00:00Z",
-            "end_date": null,
-            "mission_patches": [],
-            "type": {
-              "id": 2,
-              "name": "Human Spaceflight"
-            }
-          }
-        ],
-        "reusable": true,
-        "image": {
-          "id": 1736,
-          "name": "Falcon 9 liftoff from LC-39A",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-          "credit": "SpaceX",
-          "license": {
-            "id": 5,
-            "name": "CC BY-NC 2.0",
-            "priority": 1,
-            "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-          },
-          "single_use": false,
-          "variants": []
-        },
-        "info_url": "https://www.spacex.com/vehicles/falcon-9/",
-        "wiki_url": "https://en.wikipedia.org/wiki/Falcon_9",
-        "description": "Falcon 9 is a two-stage rocket designed and manufactured by SpaceX for the reliable and safe transport of satellites and the Dragon spacecraft into orbit. The Block 5 variant is the fifth major interval aimed at improving upon the ability for rapid reusability.",
-        "alias": "",
-        "min_stage": 2,
-        "max_stage": 2,
-        "length": 70.0,
-        "diameter": 3.65,
-        "maiden_flight": "2018-05-11",
-        "launch_cost": 52000000,
-        "launch_mass": 549.0,
-        "leo_capacity": 22800.0,
-        "gto_capacity": 8300.0,
-        "geo_capacity": null,
-        "sso_capacity": null,
-        "to_thrust": 7607.0,
-        "apogee": 200.0,
-        "total_launch_count": 659,
-        "consecutive_successful_launches": 361,
-        "successful_launches": 658,
-        "failed_launches": 1,
-        "pending_launches": 120,
-        "attempted_landings": 649,
-        "successful_landings": 644,
-        "failed_landings": 5,
-        "consecutive_successful_landings": 344,
-        "fastest_turnaround": "PT38M31S"
-      },
-      "launcher_stage": [
-        {
-          "id": 1034,
-          "type": "Core",
-          "reused": null,
-          "launcher_flight_number": null,
-          "launcher": {
-            "response_mode": "normal",
-            "id": 106,
-            "url": "https://ll.thespacedevs.com/2.3.0/launchers/106/?format=json",
-            "flight_proven": false,
-            "serial_number": "Unknown F9",
-            "is_placeholder": true,
-            "status": {
-              "id": 8,
-              "name": "N/A"
-            },
-            "image": {
-              "id": 1674,
-              "name": "[AUTO] Unknown F9 - image",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/106_image_20230708172214.png",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193443.png",
-              "credit": null,
-              "license": {
-                "id": 1,
-                "name": "Unknown",
-                "priority": 9,
-                "link": null
-              },
-              "single_use": true,
-              "variants": []
-            },
-            "details": "Booster serial number unknown.",
-            "successful_landings": null,
-            "attempted_landings": null,
-            "flights": null,
-            "last_launch_date": null,
-            "first_launch_date": null,
-            "fastest_turnaround": null
-          },
-          "previous_flight_date": null,
-          "turn_around_time": null,
-          "landing": {
-            "id": 1970,
-            "url": "https://ll.thespacedevs.com/2.3.0/landings/1970/?format=json",
-            "attempt": true,
-            "success": null,
-            "description": "The Falcon 9 first stage will land on ASDS ASOG after its flight.",
-            "downrange_distance": 635.0,
-            "landing_location": {
-              "id": 17,
-              "name": "A Shortfall of Gravitas",
-              "active": true,
-              "abbrev": "ASOG",
-              "description": "The fourth ASDS barge, A Shortfall of Gravitas (ASOG) is currently used to recover Falcon 9 and Heavy boosters in the Altantic Ocean.",
-              "location": null,
-              "longitude": null,
-              "latitude": null,
-              "image": {
-                "id": 1971,
-                "name": "ASOG with booster",
-                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/asog_with_boost_image_20240310164859.jpeg",
-                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/asog_with_boost_image_thumbnail_20240310164859.jpeg",
-                "credit": "SpaceX",
-                "license": {
-                  "id": 5,
-                  "name": "CC BY-NC 2.0",
-                  "priority": 1,
-                  "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-                },
-                "single_use": true,
-                "variants": []
-              },
-              "successful_landings": 169,
-              "attempted_landings": 170,
-              "failed_landings": 1,
-              "celestial_body": {
-                "response_mode": "normal",
-                "id": 1,
-                "name": "Earth",
-                "type": {
-                  "id": 1,
-                  "name": "Planet"
-                },
-                "diameter": 12742000.0,
-                "mass": 5.972168e+24,
-                "gravity": 9.80655,
-                "length_of_day": "1 00:00:00",
-                "atmosphere": true,
-                "image": {
-                  "id": 2040,
-                  "name": "Earth (Apollo 17)",
-                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
-                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
-                  "credit": "NASA",
-                  "license": {
-                    "id": 4,
-                    "name": "NASA Image and Media Guidelines",
-                    "priority": 0,
-                    "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-                  },
-                  "single_use": true,
-                  "variants": []
-                },
-                "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
-                "wiki_url": "https://en.wikipedia.org/wiki/Earth"
-              }
-            },
-            "type": {
-              "id": 1,
-              "name": "Autonomous Spaceport Drone Ship",
-              "abbrev": "ASDS",
-              "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
-            }
-          },
-          "previous_flight": null
-        }
-      ],
-      "spacecraft_stage": [],
-      "payloads": []
-    },
-    "mission": {
-      "id": 7874,
-      "name": "BlueBird 14-16 (Block 2 #9-11)",
-      "type": "Communications",
-      "description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
-      "image": null,
-      "orbit": {
-        "id": 8,
-        "name": "Low Earth Orbit",
-        "abbrev": "LEO",
-        "celestial_body": {
-          "response_mode": "list",
-          "id": 1,
-          "name": "Earth"
-        }
-      },
-      "agencies": [],
-      "info_urls": [],
-      "vid_urls": []
-    },
-    "pad": {
-      "id": 80,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/80/?format=json",
-      "active": true,
-      "agencies": [
-        {
-          "response_mode": "normal",
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
-          "name": "SpaceX",
-          "abbrev": "SpX",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          },
-          "featured": true,
-          "country": [
-            {
-              "id": 2,
-              "name": "United States of America",
-              "alpha_2_code": "US",
-              "alpha_3_code": "USA",
-              "nationality_name": "American",
-              "nationality_name_composed": "Americano"
-            }
-          ],
-          "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-          "administrator": "CEO: Elon Musk",
-          "founding_year": 2002,
-          "launchers": "Falcon | Starship",
-          "spacecraft": "Dragon",
-          "parent": null,
-          "image": {
-            "id": 1736,
-            "name": "Falcon 9 liftoff from LC-39A",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": false,
-            "variants": []
-          },
-          "logo": {
-            "id": 186,
-            "name": "SpaceX logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185138.png",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "social_logo": {
-            "id": 94,
-            "name": "SpaceX social logo",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_thumbnail_20260407054626.jpeg",
-            "credit": "SpaceX",
-            "license": {
-              "id": 5,
-              "name": "CC BY-NC 2.0",
-              "priority": 1,
-              "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-            },
-            "single_use": true,
-            "variants": []
-          }
-        }
-      ],
-      "name": "Space Launch Complex 40",
-      "image": {
-        "id": 2113,
-        "name": "F9 liftoff from SLC-40 (SES-24)",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg",
-        "credit": "SpaceX",
-        "license": {
-          "id": 5,
-          "name": "CC BY-NC 2.0",
-          "priority": 1,
-          "link": "https://creativecommons.org/licenses/by-nc/2.0/"
-        },
-        "single_use": false,
-        "variants": []
-      },
-      "description": "",
-      "info_url": null,
-      "wiki_url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Air_Force_Station_Space_Launch_Complex_40",
-      "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-      "latitude": 28.56194122,
-      "longitude": -80.57735736,
-      "country": {
-        "id": 2,
-        "name": "United States of America",
-        "alpha_2_code": "US",
-        "alpha_3_code": "USA",
-        "nationality_name": "American",
-        "nationality_name_composed": "Americano"
-      },
-      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_80_20200803143323.jpg",
-      "total_launch_count": 407,
-      "orbital_launch_attempt_count": 407,
-      "fastest_turnaround": "P1DT21H",
-      "location": {
-        "response_mode": "normal",
-        "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
-        "name": "Cape Canaveral SFS, FL, USA",
-        "celestial_body": {
-          "response_mode": "normal",
-          "id": 1,
-          "name": "Earth",
-          "type": {
-            "id": 1,
-            "name": "Planet"
-          },
-          "diameter": 12742000.0,
-          "mass": 5.972168e+24,
-          "gravity": 9.80655,
-          "length_of_day": "1 00:00:00",
-          "atmosphere": true,
-          "image": {
-            "id": 2040,
-            "name": "Earth (Apollo 17)",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
-            "credit": "NASA",
-            "license": {
-              "id": 4,
-              "name": "NASA Image and Media Guidelines",
-              "priority": 0,
-              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-            },
-            "single_use": true,
-            "variants": []
-          },
-          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
-          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
-          "total_attempted_launches": 7711,
-          "successful_launches": 7153,
-          "failed_launches": 558,
-          "total_attempted_landings": 1407,
-          "successful_landings": 1357,
-          "failed_landings": 50
-        },
-        "active": true,
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        },
-        "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
-        "image": {
-          "id": 2200,
-          "name": "Cape Canaveral & KSC seen from orbit (STS-43)",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_20240918151615.jpg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_thumbnail_20240918151616.jpeg",
-          "credit": "NASA",
-          "license": {
-            "id": 4,
-            "name": "NASA Image and Media Guidelines",
-            "priority": 0,
-            "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_12_20200803142519.jpg",
-        "longitude": -80.577778,
-        "latitude": 28.488889,
-        "timezone_name": "America/New_York",
-        "total_launch_count": 1136,
-        "total_landing_count": 85
-      }
-    },
-    "webcast_live": false,
-    "program": [],
-    "orbital_launch_attempt_count": 7523,
-    "location_launch_attempt_count": 1150,
-    "pad_launch_attempt_count": 412,
-    "agency_launch_attempt_count": 776,
-    "orbital_launch_attempt_count_year": 40,
-    "location_launch_attempt_count_year": 14,
-    "pad_launch_attempt_count_year": 5,
-    "agency_launch_attempt_count_year": 15,
-    "flightclub_url": null,
-    "updates": [
-      {
-        "id": 16906,
-        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-        "comment": "NET early 2027.",
-        "info_url": "https://www.launchphotography.com/Launch_Viewing_Guide.html",
-        "created_by": "Cosmic_Penguin",
-        "created_on": "2026-11-29T17:21:00Z"
-      },
-      {
-        "id": 16491,
-        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-        "comment": "Added launch (launch vehicle identity is by conjecture).",
-        "info_url": "https://x.com/AST_SpaceMobile/status/2108752632789549373",
-        "created_by": "Cosmic_Penguin",
-        "created_on": "2026-10-15T12:12:00Z"
-      }
-    ],
-    "info_urls": [],
-    "vid_urls": [],
-    "timeline": [],
-    "pad_turnaround": "P59D",
     "mission_patches": []
   }
 ]
