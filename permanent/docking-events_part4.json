@@ -1,5 +1,240 @@
 [
   {
+    "id": 67,
+    "url": "https://ll.thespacedevs.com/2.3.0/docking_events/67/",
+    "docking": "2002-04-27T07:55:50Z",
+    "departure": "2002-11-09T20:44:05Z",
+    "docking_location": {
+      "id": 20,
+      "name": "Zarya nadir",
+      "spacestation": {
+        "id": 4,
+        "url": "https://ll.thespacedevs.com/2.3.0/space_stations/4/",
+        "name": "International Space Station",
+        "image": {
+          "id": 1952,
+          "name": "ISS as seen from Shuttle Atlantis (STS-132)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/international2520space2520station_image_20190220215716.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194230.jpeg",
+          "credit": "NASA",
+          "license": {
+            "id": 4,
+            "name": "NASA Image and Media Guidelines",
+            "priority": 0,
+            "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+          },
+          "single_use": false,
+          "variants": []
+        }
+      },
+      "spacecraft": null,
+      "payload": null
+    },
+    "space_station_target": {
+      "id": 4,
+      "url": "https://ll.thespacedevs.com/2.3.0/space_stations/4/",
+      "name": "International Space Station",
+      "image": {
+        "id": 1952,
+        "name": "ISS as seen from Shuttle Atlantis (STS-132)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/international2520space2520station_image_20190220215716.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194230.jpeg",
+        "credit": "NASA",
+        "license": {
+          "id": 4,
+          "name": "NASA Image and Media Guidelines",
+          "priority": 0,
+          "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        },
+        "single_use": false,
+        "variants": []
+      }
+    },
+    "flight_vehicle_target": null,
+    "payload_flight_target": null,
+    "response_mode": "normal",
+    "flight_vehicle_chaser": {
+      "id": 227,
+      "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_flights/227/",
+      "destination": "International Space Station",
+      "mission_end": "2002-11-10T00:04:20Z",
+      "spacecraft": {
+        "response_mode": "normal",
+        "id": 96,
+        "url": "https://ll.thespacedevs.com/2.3.0/spacecraft/96/",
+        "name": "Soyuz TM-34",
+        "serial_number": "Soyuz TM 11F732A51 #208",
+        "is_placeholder": false,
+        "image": {
+          "id": 1930,
+          "name": "[AUTO] Soyuz TM - image",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_tm_image_20231228130713.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194152.jpeg",
+          "credit": null,
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "in_space": false,
+        "time_in_space": "P198DT17H37M45S",
+        "time_docked": "P196DT12H48M15S",
+        "flights_count": 1,
+        "mission_ends_count": 1,
+        "status": {
+          "id": 4,
+          "name": "Single Use"
+        },
+        "description": "Soyuz TM-34 was a Soyuz spacecraft which launched on 25 April 2002 06:26 UTC. It transported two astronauts and one spaceflight participant to the International Space Station. The astronauts consisted of Yuri Gidzenko and Roberto Vittori. The participant was tourist Mark Shuttleworth.",
+        "spacecraft_config": {
+          "response_mode": "normal",
+          "id": 41,
+          "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_configurations/41/",
+          "name": "Soyuz TM",
+          "type": {
+            "id": 2,
+            "name": "Capsule"
+          },
+          "agency": {
+            "response_mode": "list",
+            "id": 63,
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/63/",
+            "name": "Russian Federal Space Agency (ROSCOSMOS)",
+            "abbrev": "RFSA",
+            "type": {
+              "id": 1,
+              "name": "Government"
+            }
+          },
+          "family": [
+            {
+              "response_mode": "normal",
+              "id": 1,
+              "name": "Soyuz",
+              "description": "Soyuz is a series of spacecraft which has been in service since the 1960s, having made more than 140 flights. It was designed for the Soviet space program by the Korolev Design Bureau (now Energia).",
+              "manufacturer": {
+                "response_mode": "list",
+                "id": 1000,
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1000/",
+                "name": "Energia",
+                "abbrev": "OKB-1",
+                "type": {
+                  "id": 1,
+                  "name": "Government"
+                }
+              },
+              "parent": null,
+              "maiden_flight": "1966-11-28"
+            }
+          ],
+          "in_use": false,
+          "image": {
+            "id": 1930,
+            "name": "[AUTO] Soyuz TM - image",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_tm_image_20231228130713.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194152.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          }
+        },
+        "fastest_turnaround": null
+      },
+      "launch": {
+        "id": "1fbae4ea-f8ef-4014-8afe-b65213e53403",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/1fbae4ea-f8ef-4014-8afe-b65213e53403/",
+        "name": "Soyuz-U | Soyuz TM-34"
+      },
+      "landing": {
+        "id": 862,
+        "url": "https://ll.thespacedevs.com/2.3.0/landings/862/",
+        "attempt": true,
+        "success": true,
+        "description": "The Soyuz spacecraft safely landed in Kazakhstan.",
+        "downrange_distance": null,
+        "landing_location": {
+          "id": 19,
+          "name": "Kazakhstan",
+          "active": true,
+          "abbrev": "KAZ",
+          "description": "Deserts of Kazakhstan in Central Asia",
+          "location": null,
+          "longitude": null,
+          "latitude": null,
+          "image": {
+            "id": 1056,
+            "name": "Soyuz MS landing (MS-04)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520ms-122520landing_image_20190929074125.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305191514.jpeg",
+            "credit": "NASA/Bill Ingalls",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": false,
+            "variants": []
+          },
+          "successful_landings": 196,
+          "attempted_landings": 203,
+          "failed_landings": 7,
+          "celestial_body": {
+            "response_mode": "normal",
+            "id": 1,
+            "name": "Earth",
+            "type": {
+              "id": 1,
+              "name": "Planet"
+            },
+            "diameter": 12742000.0,
+            "mass": 5.972168e+24,
+            "gravity": 9.80655,
+            "length_of_day": "1 00:00:00",
+            "atmosphere": true,
+            "image": {
+              "id": 2040,
+              "name": "Earth (Apollo 17)",
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+              "credit": "NASA",
+              "license": {
+                "id": 4,
+                "name": "NASA Image and Media Guidelines",
+                "priority": 0,
+                "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+              },
+              "single_use": true,
+              "variants": []
+            },
+            "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+            "wiki_url": "https://en.wikipedia.org/wiki/Earth"
+          }
+        },
+        "type": {
+          "id": 4,
+          "name": "Parachute Landing",
+          "abbrev": "PCL",
+          "description": "Unpowered landing using parachute(s)."
+        }
+      },
+      "duration": "P198DT17H37M45S",
+      "turn_around_time": null
+    },
+    "space_station_chaser": null,
+    "payload_flight_chaser": null
+  },
+  {
     "id": 463,
     "url": "https://ll.thespacedevs.com/2.3.0/docking_events/463/",
     "docking": "2002-04-20T09:37:14Z",
@@ -4597,7 +4832,7 @@
         },
         "in_space": false,
         "time_in_space": "P58DT1H30M42S",
-        "time_docked": "P9454DT9H18M57S",
+        "time_docked": "P9469DT8H50M43S",
         "flights_count": 1,
         "mission_ends_count": 1,
         "status": {
@@ -24668,413 +24903,6 @@
         "type": null
       },
       "duration": "P44DT9H37M23S",
-      "turn_around_time": null
-    },
-    "space_station_chaser": null,
-    "payload_flight_chaser": null
-  },
-  {
-    "id": 15,
-    "url": "https://ll.thespacedevs.com/2.3.0/docking_events/15/",
-    "docking": "1988-11-28T17:15:00Z",
-    "departure": "1989-04-26T23:28:01Z",
-    "docking_location": {
-      "id": 6,
-      "name": "Kvant-1 aft",
-      "spacestation": {
-        "id": 5,
-        "url": "https://ll.thespacedevs.com/2.3.0/space_stations/5/",
-        "name": "Mir",
-        "image": {
-          "id": 1943,
-          "name": "[AUTO] Mir - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mir_image_20190218204938.jpeg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194215.jpeg",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        }
-      },
-      "spacecraft": null,
-      "payload": null
-    },
-    "space_station_target": {
-      "id": 5,
-      "url": "https://ll.thespacedevs.com/2.3.0/space_stations/5/",
-      "name": "Mir",
-      "image": {
-        "id": 1943,
-        "name": "[AUTO] Mir - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mir_image_20190218204938.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194215.jpeg",
-        "credit": null,
-        "license": {
-          "id": 1,
-          "name": "Unknown",
-          "priority": 9,
-          "link": null
-        },
-        "single_use": true,
-        "variants": []
-      }
-    },
-    "flight_vehicle_target": null,
-    "payload_flight_target": null,
-    "response_mode": "normal",
-    "flight_vehicle_chaser": {
-      "id": 254,
-      "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_flights/254/",
-      "destination": "Mir",
-      "mission_end": "1989-04-27T02:57:58Z",
-      "spacecraft": {
-        "response_mode": "normal",
-        "id": 123,
-        "url": "https://ll.thespacedevs.com/2.3.0/spacecraft/123/",
-        "name": "Soyuz TM-7",
-        "serial_number": "Soyuz TM 11F732A51 #57",
-        "is_placeholder": false,
-        "image": {
-          "id": 1930,
-          "name": "[AUTO] Soyuz TM - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_tm_image_20231228130713.jpeg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194152.jpeg",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "in_space": false,
-        "time_in_space": "P151DT11H8M24S",
-        "time_docked": "P149DT6H13M1S",
-        "flights_count": 1,
-        "mission_ends_count": 1,
-        "status": {
-          "id": 4,
-          "name": "Single Use"
-        },
-        "description": "Soyuz TM-7 was a Soyuz spacecraft which launched on 26 November 1988 15:49 UTC. It transported two members of the Expedition 4 crew and a French astronaut to Mir. The Expedition 4 crew consisted of Alexander Volkov and Sergei Krikalyov. The French astronaut was Jean-Loup Chrétien.",
-        "spacecraft_config": {
-          "response_mode": "normal",
-          "id": 41,
-          "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_configurations/41/",
-          "name": "Soyuz TM",
-          "type": {
-            "id": 2,
-            "name": "Capsule"
-          },
-          "agency": {
-            "response_mode": "list",
-            "id": 63,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/63/",
-            "name": "Russian Federal Space Agency (ROSCOSMOS)",
-            "abbrev": "RFSA",
-            "type": {
-              "id": 1,
-              "name": "Government"
-            }
-          },
-          "family": [
-            {
-              "response_mode": "normal",
-              "id": 1,
-              "name": "Soyuz",
-              "description": "Soyuz is a series of spacecraft which has been in service since the 1960s, having made more than 140 flights. It was designed for the Soviet space program by the Korolev Design Bureau (now Energia).",
-              "manufacturer": {
-                "response_mode": "list",
-                "id": 1000,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1000/",
-                "name": "Energia",
-                "abbrev": "OKB-1",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                }
-              },
-              "parent": null,
-              "maiden_flight": "1966-11-28"
-            }
-          ],
-          "in_use": false,
-          "image": {
-            "id": 1930,
-            "name": "[AUTO] Soyuz TM - image",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_tm_image_20231228130713.jpeg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194152.jpeg",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          }
-        },
-        "fastest_turnaround": null
-      },
-      "launch": {
-        "id": "55458545-e6bf-4f28-af2a-ff9d782563e6",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/55458545-e6bf-4f28-af2a-ff9d782563e6/",
-        "name": "Soyuz-U2 | Soyuz TM-7"
-      },
-      "landing": {
-        "id": 866,
-        "url": "https://ll.thespacedevs.com/2.3.0/landings/866/",
-        "attempt": true,
-        "success": true,
-        "description": "The Soyuz spacecraft safely landed in Kazakhstan.",
-        "downrange_distance": null,
-        "landing_location": {
-          "id": 19,
-          "name": "Kazakhstan",
-          "active": true,
-          "abbrev": "KAZ",
-          "description": "Deserts of Kazakhstan in Central Asia",
-          "location": null,
-          "longitude": null,
-          "latitude": null,
-          "image": {
-            "id": 1056,
-            "name": "Soyuz MS landing (MS-04)",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520ms-122520landing_image_20190929074125.jpg",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305191514.jpeg",
-            "credit": "NASA/Bill Ingalls",
-            "license": {
-              "id": 4,
-              "name": "NASA Image and Media Guidelines",
-              "priority": 0,
-              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-            },
-            "single_use": false,
-            "variants": []
-          },
-          "successful_landings": 196,
-          "attempted_landings": 203,
-          "failed_landings": 7,
-          "celestial_body": {
-            "response_mode": "normal",
-            "id": 1,
-            "name": "Earth",
-            "type": {
-              "id": 1,
-              "name": "Planet"
-            },
-            "diameter": 12742000.0,
-            "mass": 5.972168e+24,
-            "gravity": 9.80655,
-            "length_of_day": "1 00:00:00",
-            "atmosphere": true,
-            "image": {
-              "id": 2040,
-              "name": "Earth (Apollo 17)",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
-              "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
-              "credit": "NASA",
-              "license": {
-                "id": 4,
-                "name": "NASA Image and Media Guidelines",
-                "priority": 0,
-                "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-              },
-              "single_use": true,
-              "variants": []
-            },
-            "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
-            "wiki_url": "https://en.wikipedia.org/wiki/Earth"
-          }
-        },
-        "type": {
-          "id": 4,
-          "name": "Parachute Landing",
-          "abbrev": "PCL",
-          "description": "Unpowered landing using parachute(s)."
-        }
-      },
-      "duration": "P151DT11H8M24S",
-      "turn_around_time": null
-    },
-    "space_station_chaser": null,
-    "payload_flight_chaser": null
-  },
-  {
-    "id": 330,
-    "url": "https://ll.thespacedevs.com/2.3.0/docking_events/330/",
-    "docking": "1988-09-12T01:22:28Z",
-    "departure": "1988-11-23T12:12:46Z",
-    "docking_location": {
-      "id": 6,
-      "name": "Kvant-1 aft",
-      "spacestation": {
-        "id": 5,
-        "url": "https://ll.thespacedevs.com/2.3.0/space_stations/5/",
-        "name": "Mir",
-        "image": {
-          "id": 1943,
-          "name": "[AUTO] Mir - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mir_image_20190218204938.jpeg",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194215.jpeg",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        }
-      },
-      "spacecraft": null,
-      "payload": null
-    },
-    "space_station_target": {
-      "id": 5,
-      "url": "https://ll.thespacedevs.com/2.3.0/space_stations/5/",
-      "name": "Mir",
-      "image": {
-        "id": 1943,
-        "name": "[AUTO] Mir - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mir_image_20190218204938.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194215.jpeg",
-        "credit": null,
-        "license": {
-          "id": 1,
-          "name": "Unknown",
-          "priority": 9,
-          "link": null
-        },
-        "single_use": true,
-        "variants": []
-      }
-    },
-    "flight_vehicle_target": null,
-    "payload_flight_target": null,
-    "response_mode": "normal",
-    "flight_vehicle_chaser": {
-      "id": 531,
-      "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_flights/531/",
-      "destination": "Mir",
-      "mission_end": "1988-11-23T19:06:58Z",
-      "spacecraft": {
-        "response_mode": "normal",
-        "id": 377,
-        "url": "https://ll.thespacedevs.com/2.3.0/spacecraft/377/",
-        "name": "Progress 38",
-        "serial_number": "Progress 38 (No.146)",
-        "is_placeholder": false,
-        "image": {
-          "id": 1920,
-          "name": "[AUTO] Progress 7K-TG - image",
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/progress_7k-tg_image_20231220085840.png",
-          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194135.png",
-          "credit": null,
-          "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
-          },
-          "single_use": true,
-          "variants": []
-        },
-        "in_space": false,
-        "time_in_space": "P74DT19H33M18S",
-        "time_docked": "P72DT10H50M18S",
-        "flights_count": 1,
-        "mission_ends_count": 1,
-        "status": {
-          "id": 4,
-          "name": "Single Use"
-        },
-        "description": "Progress 38 (Russian: Прогресс 38), was a Progress spacecraft used to resupply the space station Mir.",
-        "spacecraft_config": {
-          "response_mode": "normal",
-          "id": 8,
-          "url": "https://ll.thespacedevs.com/2.3.0/spacecraft_configurations/8/",
-          "name": "Progress 7K-TG",
-          "type": {
-            "id": 4,
-            "name": "Cargo Resupply"
-          },
-          "agency": {
-            "response_mode": "list",
-            "id": 63,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/63/",
-            "name": "Russian Federal Space Agency (ROSCOSMOS)",
-            "abbrev": "RFSA",
-            "type": {
-              "id": 1,
-              "name": "Government"
-            }
-          },
-          "family": [
-            {
-              "response_mode": "normal",
-              "id": 2,
-              "name": "Progress",
-              "description": "The Progress is a Russian expendable cargo spacecraft. Its purpose is to deliver the supplies needed to sustain a human presence in orbit.",
-              "manufacturer": {
-                "response_mode": "list",
-                "id": 1000,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1000/",
-                "name": "Energia",
-                "abbrev": "OKB-1",
-                "type": {
-                  "id": 1,
-                  "name": "Government"
-                }
-              },
-              "parent": null,
-              "maiden_flight": "1978-01-20"
-            }
-          ],
-          "in_use": false,
-          "image": {
-            "id": 1920,
-            "name": "[AUTO] Progress 7K-TG - image",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/progress_7k-tg_image_20231220085840.png",
-            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194135.png",
-            "credit": null,
-            "license": {
-              "id": 1,
-              "name": "Unknown",
-              "priority": 9,
-              "link": null
-            },
-            "single_use": true,
-            "variants": []
-          }
-        },
-        "fastest_turnaround": null
-      },
-      "launch": {
-        "id": "927c8800-ccf4-44a9-b82b-5fcacf13a700",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/927c8800-ccf4-44a9-b82b-5fcacf13a700/",
-        "name": "Soyuz-U2 | Progress 38"
-      },
-      "landing": {
-        "id": 532,
-        "url": "https://ll.thespacedevs.com/2.3.0/landings/532/",
-        "attempt": false,
-        "success": null,
-        "description": "The Progress spacecraft burned up upon entering Earth's atmosphere.",
-        "downrange_distance": null,
-        "landing_location": null,
-        "type": null
-      },
-      "duration": "P74DT19H33M18S",
       "turn_around_time": null
     },
     "space_station_chaser": null,
