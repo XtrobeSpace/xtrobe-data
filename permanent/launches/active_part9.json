@@ -1,10 +1,10 @@
 [
   {
-    "id": "be192717-7a53-4dd6-8977-2200a4fe9773",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/be192717-7a53-4dd6-8977-2200a4fe9773/",
-    "name": "Vulcan | NROL-83",
+    "id": "d40b57ec-e294-4aa2-9822-33eb222105cb",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/d40b57ec-e294-4aa2-9822-33eb222105cb/?format=json",
+    "name": "Vulcan | USSF-16",
     "response_mode": "detailed",
-    "slug": "vulcan-nrol-83",
+    "slug": "vulcan-ussf-16",
     "launch_designator": null,
     "status": {
       "id": 2,
@@ -12,7 +12,7 @@
       "abbrev": "TBD",
       "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
     },
-    "last_updated": "2026-11-24T19:58:43Z",
+    "last_updated": "2026-11-24T19:59:22Z",
     "net": "2027-12-31T00:00:00Z",
     "net_precision": {
       "id": 14,
@@ -45,7 +45,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 124,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
       "name": "United Launch Alliance",
       "abbrev": "ULA",
       "type": {
@@ -134,11 +134,11 @@
       "social_media_links": []
     },
     "rocket": {
-      "id": 7898,
+      "id": 7594,
       "configuration": {
         "response_mode": "detailed",
         "id": 200,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/?format=json",
         "name": "Vulcan",
         "families": [
           {
@@ -149,7 +149,7 @@
               {
                 "response_mode": "normal",
                 "id": 124,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
                 "name": "United Launch Alliance",
                 "abbrev": "ULA",
                 "type": {
@@ -260,7 +260,663 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 124,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
+          "name": "United Launch Alliance",
+          "abbrev": "ULA",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          },
+          "featured": true,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "United Launch Alliance (ULA) is a joint venture of Lockheed Martin Space Systems and Boeing Defense, Space & Security. ULA was formed in December 2006 by combining the teams at these companies which provide spacecraft launch services to the government of the United States. ULA launches from both coasts of the US. They launch their Atlas V vehicle from LC-41 in Cape Canaveral and LC-3E at Vandeberg. Their Delta IV launches from LC-37 at Cape Canaveral and LC-6 at Vandenberg.",
+          "administrator": "CEO: Mark Peller",
+          "founding_year": 2006,
+          "launchers": "Atlas | Delta | Vulcan",
+          "spacecraft": "",
+          "parent": null,
+          "image": {
+            "id": 30,
+            "name": "[AUTO] United Launch Alliance - image",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_launch_a_image_20210412201210.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184706.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "logo": {
+            "id": 191,
+            "name": "[AUTO] United Launch Alliance - logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_logo_20210412195953.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185148.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 97,
+            "name": "[AUTO] United Launch Alliance - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_nation_20230531043703.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184852.jpeg",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 176,
+          "consecutive_successful_launches": 0,
+          "successful_launches": 175,
+          "failed_launches": 1,
+          "pending_launches": 71,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://www.ulalaunch.com/",
+          "wiki_url": "https://en.wikipedia.org/wiki/United_Launch_Alliance",
+          "social_media_links": []
+        },
+        "program": [],
+        "reusable": false,
+        "image": {
+          "id": 1863,
+          "name": "Vulcan VC2S at SLC-41",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193953.jpeg",
+          "credit": "United Launch Alliance",
+          "license": {
+            "id": 10,
+            "name": "ULA Image Use Policy",
+            "priority": 3,
+            "link": "https://www.ulalaunch.com/terms-and-conditions"
+          },
+          "single_use": false,
+          "variants": []
+        },
+        "info_url": "https://www.ulalaunch.com/rockets/vulcan-centaur",
+        "wiki_url": "https://en.wikipedia.org/wiki/Vulcan_Centaur#Certification_flights",
+        "description": "Vulcan",
+        "alias": "",
+        "min_stage": 2,
+        "max_stage": 2,
+        "length": null,
+        "diameter": 5.4,
+        "maiden_flight": null,
+        "launch_cost": null,
+        "launch_mass": null,
+        "leo_capacity": null,
+        "gto_capacity": null,
+        "geo_capacity": null,
+        "sso_capacity": null,
+        "to_thrust": null,
+        "apogee": null,
+        "total_launch_count": 0,
+        "consecutive_successful_launches": 0,
+        "successful_launches": 0,
+        "failed_launches": 0,
+        "pending_launches": 24,
+        "attempted_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "consecutive_successful_landings": 0,
+        "fastest_turnaround": null
+      },
+      "launcher_stage": [],
+      "spacecraft_stage": [],
+      "payloads": []
+    },
+    "mission": {
+      "id": 6036,
+      "name": "USSF-16",
+      "type": "Government/Top Secret",
+      "description": "Classified payload for the US Space Force.",
+      "image": null,
+      "orbit": {
+        "id": 25,
+        "name": "Unknown",
+        "abbrev": "N/A",
+        "celestial_body": {
+          "response_mode": "list",
+          "id": 1,
+          "name": "Earth"
+        }
+      },
+      "agencies": [
+        {
+          "response_mode": "normal",
+          "id": 1041,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
+          "name": "United States Space Force",
+          "abbrev": "USSF",
+          "type": {
+            "id": 1,
+            "name": "Government"
+          },
+          "featured": false,
+          "country": [
+            {
+              "id": 2,
+              "name": "United States of America",
+              "alpha_2_code": "US",
+              "alpha_3_code": "USA",
+              "nationality_name": "American",
+              "nationality_name_composed": "Americano"
+            }
+          ],
+          "description": "The United States Space Force (USSF) is the space service branch of the U.S. Armed Forces, one of the eight U.S. uniformed services.",
+          "administrator": "Chief of Space Operations: Gen. Douglas Schiess",
+          "founding_year": 2019,
+          "launchers": "",
+          "spacecraft": "",
+          "parent": null,
+          "image": null,
+          "logo": {
+            "id": 194,
+            "name": "United States Space Force logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520states2520space2520force_logo_20221102113048.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185155.png",
+            "credit": "USSF",
+            "license": {
+              "id": 17,
+              "name": "Department of Defense Image Use Policy",
+              "priority": 6,
+              "link": "https://www.dimoc.mil/resources/limitations/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "social_logo": {
+            "id": 2472,
+            "name": "United States Space Force social logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_states_s_image_20250916065613.jpg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_states_s_image_thumbnail_20250916065613.jpeg",
+            "credit": "USSF",
+            "license": {
+              "id": 17,
+              "name": "Department of Defense Image Use Policy",
+              "priority": 6,
+              "link": "https://www.dimoc.mil/resources/limitations/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 0,
+          "consecutive_successful_launches": 0,
+          "successful_launches": 0,
+          "failed_launches": 0,
+          "pending_launches": 0,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": "https://www.spaceforce.mil/",
+          "wiki_url": "https://en.wikipedia.org/wiki/United_States_Space_Force",
+          "social_media_links": []
+        }
+      ],
+      "info_urls": [],
+      "vid_urls": []
+    },
+    "pad": {
+      "id": 29,
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/29/?format=json",
+      "active": true,
+      "agencies": [],
+      "name": "Space Launch Complex 41",
+      "image": {
+        "id": 1394,
+        "name": "Atlas V 541 on the pad (Mars 2020/Perseverance rover & Ingenuity helicopter)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas2520v252_image_20200729144937.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192627.jpeg",
+        "credit": "United Launch Alliance",
+        "license": {
+          "id": 10,
+          "name": "ULA Image Use Policy",
+          "priority": 3,
+          "link": "https://www.ulalaunch.com/terms-and-conditions"
+        },
+        "single_use": false,
+        "variants": []
+      },
+      "description": "",
+      "info_url": null,
+      "wiki_url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Air_Force_Station_Space_Launch_Complex_41",
+      "map_url": "https://www.google.com/maps?q=28.58341025,-80.58303644",
+      "latitude": 28.58341025,
+      "longitude": -80.58303644,
+      "country": {
+        "id": 2,
+        "name": "United States of America",
+        "alpha_2_code": "US",
+        "alpha_3_code": "USA",
+        "nationality_name": "American",
+        "nationality_name_composed": "Americano"
+      },
+      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_29_20200803143528.jpg",
+      "total_launch_count": 126,
+      "orbital_launch_attempt_count": 126,
+      "fastest_turnaround": "P15DT22H26M17S",
+      "location": {
+        "response_mode": "normal",
+        "id": 12,
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
+        "name": "Cape Canaveral SFS, FL, USA",
+        "celestial_body": {
+          "response_mode": "normal",
+          "id": 1,
+          "name": "Earth",
+          "type": {
+            "id": 1,
+            "name": "Planet"
+          },
+          "diameter": 12742000.0,
+          "mass": 5.972168e+24,
+          "gravity": 9.80655,
+          "length_of_day": "1 00:00:00",
+          "atmosphere": true,
+          "image": {
+            "id": 2040,
+            "name": "Earth (Apollo 17)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+            "credit": "NASA",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
+          "total_attempted_launches": 7711,
+          "successful_launches": 7153,
+          "failed_launches": 558,
+          "total_attempted_landings": 1407,
+          "successful_landings": 1357,
+          "failed_landings": 50
+        },
+        "active": true,
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        },
+        "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
+        "image": {
+          "id": 2200,
+          "name": "Cape Canaveral & KSC seen from orbit (STS-43)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_20240918151615.jpg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cape_canaveral__image_thumbnail_20240918151616.jpeg",
+          "credit": "NASA",
+          "license": {
+            "id": 4,
+            "name": "NASA Image and Media Guidelines",
+            "priority": 0,
+            "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_12_20200803142519.jpg",
+        "longitude": -80.577778,
+        "latitude": 28.488889,
+        "timezone_name": "America/New_York",
+        "total_launch_count": 1136,
+        "total_landing_count": 85
+      }
+    },
+    "webcast_live": false,
+    "program": [],
+    "orbital_launch_attempt_count": 7711,
+    "location_launch_attempt_count": 1214,
+    "pad_launch_attempt_count": 141,
+    "agency_launch_attempt_count": 198,
+    "orbital_launch_attempt_count_year": 229,
+    "location_launch_attempt_count_year": 78,
+    "pad_launch_attempt_count_year": 15,
+    "agency_launch_attempt_count_year": 22,
+    "flightclub_url": null,
+    "updates": [
+      {
+        "id": 1750,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+        "comment": "Adding launch",
+        "info_url": "https://www.ssc.spaceforce.mil/Portals/3/Documents/PRESS%20RELEASES/SSC%20Issues%20Launch%20Task%20Orders%20for%20FY22%20NSS%20Missions.pdf",
+        "created_by": "Nosu",
+        "created_on": "2022-05-27T10:18:45Z"
+      }
+    ],
+    "info_urls": [],
+    "vid_urls": [],
+    "timeline": [],
+    "pad_turnaround": "P184D",
+    "mission_patches": [
+      {
+        "id": 743,
+        "name": "US Space Force Patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/us2520space25_mission_patch_20221102113104.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 1041,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
+          "name": "United States Space Force",
+          "abbrev": "USSF",
+          "type": {
+            "id": 1,
+            "name": "Government"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
+  },
+  {
+    "id": "be192717-7a53-4dd6-8977-2200a4fe9773",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/be192717-7a53-4dd6-8977-2200a4fe9773/?format=json",
+    "name": "Vulcan | NROL-83",
+    "response_mode": "detailed",
+    "slug": "vulcan-nrol-83",
+    "launch_designator": null,
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD",
+      "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+    },
+    "last_updated": "2026-11-24T19:58:43Z",
+    "net": "2027-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 14,
+      "name": "Year",
+      "abbrev": "Y",
+      "description": "The T-0 is expected in the given year."
+    },
+    "window_end": "2027-12-31T00:00:00Z",
+    "window_start": "2027-12-31T00:00:00Z",
+    "image": {
+      "id": 1863,
+      "name": "Vulcan VC2S at SLC-41",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193953.jpeg",
+      "credit": "United Launch Alliance",
+      "license": {
+        "id": 10,
+        "name": "ULA Image Use Policy",
+        "priority": 3,
+        "link": "https://www.ulalaunch.com/terms-and-conditions"
+      },
+      "single_use": false,
+      "variants": []
+    },
+    "infographic": null,
+    "probability": null,
+    "weather_concerns": null,
+    "failreason": "",
+    "hashtag": null,
+    "launch_service_provider": {
+      "response_mode": "normal",
+      "id": 124,
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
+      "name": "United Launch Alliance",
+      "abbrev": "ULA",
+      "type": {
+        "id": 3,
+        "name": "Commercial"
+      },
+      "featured": true,
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ],
+      "description": "United Launch Alliance (ULA) is a joint venture of Lockheed Martin Space Systems and Boeing Defense, Space & Security. ULA was formed in December 2006 by combining the teams at these companies which provide spacecraft launch services to the government of the United States. ULA launches from both coasts of the US. They launch their Atlas V vehicle from LC-41 in Cape Canaveral and LC-3E at Vandeberg. Their Delta IV launches from LC-37 at Cape Canaveral and LC-6 at Vandenberg.",
+      "administrator": "CEO: Mark Peller",
+      "founding_year": 2006,
+      "launchers": "Atlas | Delta | Vulcan",
+      "spacecraft": "",
+      "parent": null,
+      "image": {
+        "id": 30,
+        "name": "[AUTO] United Launch Alliance - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_launch_a_image_20210412201210.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184706.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "logo": {
+        "id": 191,
+        "name": "[AUTO] United Launch Alliance - logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_logo_20210412195953.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185148.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "social_logo": {
+        "id": 97,
+        "name": "[AUTO] United Launch Alliance - social_logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_nation_20230531043703.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184852.jpeg",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "total_launch_count": 176,
+      "consecutive_successful_launches": 0,
+      "successful_launches": 175,
+      "failed_launches": 1,
+      "pending_launches": 71,
+      "consecutive_successful_landings": 0,
+      "successful_landings": 0,
+      "failed_landings": 0,
+      "attempted_landings": 0,
+      "successful_landings_spacecraft": 0,
+      "failed_landings_spacecraft": 0,
+      "attempted_landings_spacecraft": 0,
+      "successful_landings_payload": 0,
+      "failed_landings_payload": 0,
+      "attempted_landings_payload": 0,
+      "info_url": "https://www.ulalaunch.com/",
+      "wiki_url": "https://en.wikipedia.org/wiki/United_Launch_Alliance",
+      "social_media_links": []
+    },
+    "rocket": {
+      "id": 7898,
+      "configuration": {
+        "response_mode": "detailed",
+        "id": 200,
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/?format=json",
+        "name": "Vulcan",
+        "families": [
+          {
+            "response_mode": "detailed",
+            "id": 170,
+            "name": "Vulcan",
+            "manufacturer": [
+              {
+                "response_mode": "normal",
+                "id": 124,
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
+                "name": "United Launch Alliance",
+                "abbrev": "ULA",
+                "type": {
+                  "id": 3,
+                  "name": "Commercial"
+                },
+                "featured": true,
+                "country": [
+                  {
+                    "id": 2,
+                    "name": "United States of America",
+                    "alpha_2_code": "US",
+                    "alpha_3_code": "USA",
+                    "nationality_name": "American",
+                    "nationality_name_composed": "Americano"
+                  }
+                ],
+                "description": "United Launch Alliance (ULA) is a joint venture of Lockheed Martin Space Systems and Boeing Defense, Space & Security. ULA was formed in December 2006 by combining the teams at these companies which provide spacecraft launch services to the government of the United States. ULA launches from both coasts of the US. They launch their Atlas V vehicle from LC-41 in Cape Canaveral and LC-3E at Vandeberg. Their Delta IV launches from LC-37 at Cape Canaveral and LC-6 at Vandenberg.",
+                "administrator": "CEO: Mark Peller",
+                "founding_year": 2006,
+                "launchers": "Atlas | Delta | Vulcan",
+                "spacecraft": "",
+                "parent": null,
+                "image": {
+                  "id": 30,
+                  "name": "[AUTO] United Launch Alliance - image",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_launch_a_image_20210412201210.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184706.png",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "logo": {
+                  "id": 191,
+                  "name": "[AUTO] United Launch Alliance - logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_logo_20210412195953.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305185148.png",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "social_logo": {
+                  "id": 97,
+                  "name": "[AUTO] United Launch Alliance - social_logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_nation_20230531043703.jpg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184852.jpeg",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "total_launch_count": 176,
+                "consecutive_successful_launches": 0,
+                "successful_launches": 175,
+                "failed_launches": 1,
+                "pending_launches": 71,
+                "consecutive_successful_landings": 0,
+                "successful_landings": 0,
+                "failed_landings": 0,
+                "attempted_landings": 0,
+                "successful_landings_spacecraft": 0,
+                "failed_landings_spacecraft": 0,
+                "attempted_landings_spacecraft": 0,
+                "successful_landings_payload": 0,
+                "failed_landings_payload": 0,
+                "attempted_landings_payload": 0,
+                "info_url": "https://www.ulalaunch.com/",
+                "wiki_url": "https://en.wikipedia.org/wiki/United_Launch_Alliance",
+                "social_media_links": []
+              }
+            ],
+            "parent": null,
+            "description": "",
+            "active": true,
+            "maiden_flight": "2024-01-08",
+            "total_launch_count": 5,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 4,
+            "failed_launches": 1,
+            "pending_launches": 65,
+            "attempted_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "consecutive_successful_landings": 0
+          }
+        ],
+        "full_name": "Vulcan",
+        "variant": "Vulcan",
+        "active": true,
+        "is_placeholder": false,
+        "manufacturer": {
+          "response_mode": "normal",
+          "id": 124,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
           "name": "United Launch Alliance",
           "abbrev": "ULA",
           "type": {
@@ -417,7 +1073,7 @@
         {
           "response_mode": "normal",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -483,13 +1139,13 @@
     },
     "pad": {
       "id": 24,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/24/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/24/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 161,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/161/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/161/?format=json",
           "name": "United States Air Force",
           "abbrev": "USAF",
           "type": {
@@ -583,7 +1239,7 @@
       "location": {
         "response_mode": "normal",
         "id": 11,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=json",
         "name": "Vandenberg SFB, CA, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -684,7 +1340,7 @@
   },
   {
     "id": "ac92d963-ebfb-4d18-b48c-04102d8dce8e",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/ac92d963-ebfb-4d18-b48c-04102d8dce8e/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/ac92d963-ebfb-4d18-b48c-04102d8dce8e/?format=json",
     "name": "Vulcan | NROL-64",
     "response_mode": "detailed",
     "slug": "vulcan-nrol-64",
@@ -728,7 +1384,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 124,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
       "name": "United Launch Alliance",
       "abbrev": "ULA",
       "type": {
@@ -821,7 +1477,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 200,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/?format=json",
         "name": "Vulcan",
         "families": [
           {
@@ -832,7 +1488,7 @@
               {
                 "response_mode": "normal",
                 "id": 124,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
                 "name": "United Launch Alliance",
                 "abbrev": "ULA",
                 "type": {
@@ -943,7 +1599,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 124,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
           "name": "United Launch Alliance",
           "abbrev": "ULA",
           "type": {
@@ -1100,7 +1756,7 @@
         {
           "response_mode": "normal",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -1166,7 +1822,7 @@
     },
     "pad": {
       "id": 29,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/29/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/29/?format=json",
       "active": true,
       "agencies": [],
       "name": "Space Launch Complex 41",
@@ -1206,7 +1862,7 @@
       "location": {
         "response_mode": "normal",
         "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
         "name": "Cape Canaveral SFS, FL, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -1315,7 +1971,7 @@
   },
   {
     "id": "6f7eb79a-e288-494c-b122-730048df3440",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/6f7eb79a-e288-494c-b122-730048df3440/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/6f7eb79a-e288-494c-b122-730048df3440/?format=json",
     "name": "Vulcan | NROL-100",
     "response_mode": "detailed",
     "slug": "vulcan-nrol-100",
@@ -1359,7 +2015,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 124,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
       "name": "United Launch Alliance",
       "abbrev": "ULA",
       "type": {
@@ -1452,7 +2108,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 200,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/200/?format=json",
         "name": "Vulcan",
         "families": [
           {
@@ -1463,7 +2119,7 @@
               {
                 "response_mode": "normal",
                 "id": 124,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
                 "name": "United Launch Alliance",
                 "abbrev": "ULA",
                 "type": {
@@ -1574,7 +2230,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 124,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/124/?format=json",
           "name": "United Launch Alliance",
           "abbrev": "ULA",
           "type": {
@@ -1731,7 +2387,7 @@
         {
           "response_mode": "normal",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -1797,13 +2453,13 @@
     },
     "pad": {
       "id": 24,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/24/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/24/?format=json",
       "active": true,
       "agencies": [
         {
           "response_mode": "normal",
           "id": 161,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/161/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/161/?format=json",
           "name": "United States Air Force",
           "abbrev": "USAF",
           "type": {
@@ -1897,7 +2553,7 @@
       "location": {
         "response_mode": "normal",
         "id": 11,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=json",
         "name": "Vandenberg SFB, CA, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -17320,7 +17976,7 @@
   },
   {
     "id": "dfd444f9-ddda-4b35-8f51-cda7cd801809",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/dfd444f9-ddda-4b35-8f51-cda7cd801809/?format=json",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/dfd444f9-ddda-4b35-8f51-cda7cd801809/",
     "name": "Falcon 9 Block 5 | Rivada 1",
     "response_mode": "detailed",
     "slug": "falcon-9-block-5-rivada-1",
@@ -17364,7 +18020,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 121,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
       "name": "SpaceX",
       "abbrev": "SpX",
       "type": {
@@ -17540,7 +18196,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 164,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=json",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
         "name": "Falcon 9",
         "families": [
           {
@@ -17551,7 +18207,7 @@
               {
                 "response_mode": "normal",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -17745,7 +18401,7 @@
               {
                 "response_mode": "normal",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -17925,7 +18581,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -18019,7 +18675,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -18194,7 +18850,7 @@
           {
             "response_mode": "normal",
             "id": 5,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=json",
+            "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
             "name": "Commercial Crew Program",
             "image": {
               "id": 1869,
@@ -18218,7 +18874,7 @@
               {
                 "response_mode": "list",
                 "id": 80,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
                 "name": "Boeing",
                 "abbrev": "BA",
                 "type": {
@@ -18229,7 +18885,7 @@
               {
                 "response_mode": "list",
                 "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
                 "name": "National Aeronautics and Space Administration",
                 "abbrev": "NASA",
                 "type": {
@@ -18240,7 +18896,7 @@
               {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18260,7 +18916,7 @@
           {
             "response_mode": "normal",
             "id": 11,
-            "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=json",
+            "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
             "name": "Commercial Resupply Services",
             "image": {
               "id": 1878,
@@ -18284,7 +18940,7 @@
               {
                 "response_mode": "list",
                 "id": 44,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
                 "name": "National Aeronautics and Space Administration",
                 "abbrev": "NASA",
                 "type": {
@@ -18295,7 +18951,7 @@
               {
                 "response_mode": "list",
                 "id": 257,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
                 "name": "Northrop Grumman Space Systems",
                 "abbrev": "NGSS",
                 "type": {
@@ -18306,7 +18962,7 @@
               {
                 "response_mode": "list",
                 "id": 1020,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
                 "name": "Sierra Nevada Corporation",
                 "abbrev": "SNC",
                 "type": {
@@ -18317,7 +18973,7 @@
               {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -18388,7 +19044,7 @@
           "launcher": {
             "response_mode": "normal",
             "id": 106,
-            "url": "https://ll.thespacedevs.com/2.3.0/launchers/106/?format=json",
+            "url": "https://ll.thespacedevs.com/2.3.0/launchers/106/",
             "flight_proven": false,
             "serial_number": "Unknown F9",
             "is_placeholder": true,
@@ -18423,7 +19079,7 @@
           "turn_around_time": null,
           "landing": {
             "id": 1247,
-            "url": "https://ll.thespacedevs.com/2.3.0/landings/1247/?format=json",
+            "url": "https://ll.thespacedevs.com/2.3.0/landings/1247/",
             "attempt": true,
             "success": null,
             "description": "The Falcon 9 first stage will land on ASDS OCISLY after this flight.",
@@ -18520,7 +19176,7 @@
         {
           "response_mode": "normal",
           "id": 1076,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1076/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1076/",
           "name": "Rivada Space Networks",
           "abbrev": "RivadaSpace",
           "type": {
@@ -18600,7 +19256,7 @@
     },
     "pad": {
       "id": 16,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/16/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
       "active": true,
       "agencies": [],
       "name": "Space Launch Complex 4E",
@@ -18640,7 +19296,7 @@
       "location": {
         "response_mode": "normal",
         "id": 11,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=json",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
         "name": "Vandenberg SFB, CA, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -18741,7 +19397,7 @@
   },
   {
     "id": "b3a7aacd-4f23-45a8-aa6c-da9f34804452",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/b3a7aacd-4f23-45a8-aa6c-da9f34804452/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/b3a7aacd-4f23-45a8-aa6c-da9f34804452/?format=json",
     "name": "Unknown | Owlet-01",
     "response_mode": "detailed",
     "slug": "unknown-owlet-01",
@@ -18771,7 +19427,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 183,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/?format=json",
       "name": "Unknown",
       "abbrev": "UNK",
       "type": {
@@ -18836,7 +19492,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 511,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/511/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/511/?format=json",
         "name": "Unknown Launch Vehicle",
         "families": [],
         "full_name": "Unknown Launch Vehicle",
@@ -18846,7 +19502,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 183,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/?format=json",
           "name": "Unknown",
           "abbrev": "UNK",
           "type": {
@@ -18963,7 +19619,7 @@
     },
     "pad": {
       "id": 72,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/72/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/72/?format=json",
       "active": true,
       "agencies": [],
       "name": "Unknown Pad",
@@ -18989,7 +19645,7 @@
       "location": {
         "response_mode": "normal",
         "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
         "name": "Cape Canaveral SFS, FL, USA",
         "celestial_body": {
           "response_mode": "normal",
@@ -19090,7 +19746,7 @@
   },
   {
     "id": "581d1d85-bbe8-48f1-9dac-5b4e63503896",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/581d1d85-bbe8-48f1-9dac-5b4e63503896/",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/581d1d85-bbe8-48f1-9dac-5b4e63503896/?format=json",
     "name": "Unknown | VCLS Demo 2 Mission One",
     "response_mode": "detailed",
     "slug": "unknown-vcls-demo-2-mission-one",
@@ -19120,7 +19776,7 @@
     "launch_service_provider": {
       "response_mode": "normal",
       "id": 183,
-      "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/?format=json",
       "name": "Unknown",
       "abbrev": "UNK",
       "type": {
@@ -19185,7 +19841,7 @@
       "configuration": {
         "response_mode": "detailed",
         "id": 511,
-        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/511/",
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/511/?format=json",
         "name": "Unknown Launch Vehicle",
         "families": [],
         "full_name": "Unknown Launch Vehicle",
@@ -19195,7 +19851,7 @@
         "manufacturer": {
           "response_mode": "normal",
           "id": 183,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/183/?format=json",
           "name": "Unknown",
           "abbrev": "UNK",
           "type": {
@@ -19312,7 +19968,7 @@
     },
     "pad": {
       "id": 72,
-      "url": "https://ll.thespacedevs.com/2.3.0/pads/72/",
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/72/?format=json",
       "active": true,
       "agencies": [],
       "name": "Unknown Pad",
@@ -19338,7 +19994,7 @@
       "location": {
         "response_mode": "normal",
         "id": 12,
-        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
         "name": "Cape Canaveral SFS, FL, USA",
         "celestial_body": {
           "response_mode": "normal",
