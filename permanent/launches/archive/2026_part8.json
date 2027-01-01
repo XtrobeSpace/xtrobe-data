@@ -20759,5 +20759,512 @@
     "timeline": [],
     "pad_turnaround": "P0D",
     "mission_patches": []
+  },
+  {
+    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+    "response_mode": "detailed",
+    "slug": "kuaizhou-11-dear-6-dear-11",
+    "launch_designator": "2026-274",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success",
+      "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
+    },
+    "last_updated": "2026-12-03T01:05:12Z",
+    "net": "2026-12-02T11:56:00Z",
+    "net_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN",
+      "description": "The T-0 is accurate to the minute."
+    },
+    "window_end": "2026-12-02T12:33:00Z",
+    "window_start": "2026-12-02T11:48:00Z",
+    "image": {
+      "id": 2099,
+      "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+      "credit": "中国航天科工",
+      "license": {
+        "id": 1,
+        "name": "Unknown",
+        "priority": 9,
+        "link": null
+      },
+      "single_use": true,
+      "variants": []
+    },
+    "infographic": null,
+    "probability": null,
+    "weather_concerns": null,
+    "failreason": "",
+    "hashtag": null,
+    "launch_service_provider": {
+      "response_mode": "normal",
+      "id": 194,
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/194/",
+      "name": "ExPace",
+      "abbrev": "EP",
+      "type": {
+        "id": 3,
+        "name": "Commercial"
+      },
+      "featured": false,
+      "country": [
+        {
+          "id": 6,
+          "name": "China",
+          "alpha_2_code": "CN",
+          "alpha_3_code": "CHN",
+          "nationality_name": "Chinese",
+          "nationality_name_composed": "Sino"
+        }
+      ],
+      "description": "ExPace is a Chinese space rocket company based in Wuhan, Hubei, China. It is a wholly owned subsidiary of missileer China Aerospace Science and Industry Corporation (CASIC), a Chinese state-owned company, and serves as its commercial rocket division. ExPace is focused on small satellite launchers to low Earth orbit.",
+      "administrator": "CEO: Zhang Di",
+      "founding_year": 2016,
+      "launchers": "",
+      "spacecraft": "",
+      "parent": null,
+      "image": null,
+      "logo": null,
+      "social_logo": {
+        "id": 57,
+        "name": "[AUTO] ExPace - social_logo",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/expace_nation_20230608044150.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184756.png",
+        "credit": null,
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": true,
+        "variants": []
+      },
+      "total_launch_count": 37,
+      "consecutive_successful_launches": 8,
+      "successful_launches": 33,
+      "failed_launches": 4,
+      "pending_launches": 0,
+      "consecutive_successful_landings": 0,
+      "successful_landings": 0,
+      "failed_landings": 0,
+      "attempted_landings": 0,
+      "successful_landings_spacecraft": 0,
+      "failed_landings_spacecraft": 0,
+      "attempted_landings_spacecraft": 0,
+      "successful_landings_payload": 0,
+      "failed_landings_payload": 0,
+      "attempted_landings_payload": 0,
+      "info_url": null,
+      "wiki_url": "https://en.wikipedia.org/wiki/ExPace",
+      "social_media_links": []
+    },
+    "rocket": {
+      "id": 9297,
+      "configuration": {
+        "response_mode": "detailed",
+        "id": 194,
+        "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/194/",
+        "name": "Kuaizhou 11",
+        "families": [
+          {
+            "response_mode": "detailed",
+            "id": 100,
+            "name": "Kuaizhou",
+            "manufacturer": [
+              {
+                "response_mode": "normal",
+                "id": 194,
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/194/",
+                "name": "ExPace",
+                "abbrev": "EP",
+                "type": {
+                  "id": 3,
+                  "name": "Commercial"
+                },
+                "featured": false,
+                "country": [
+                  {
+                    "id": 6,
+                    "name": "China",
+                    "alpha_2_code": "CN",
+                    "alpha_3_code": "CHN",
+                    "nationality_name": "Chinese",
+                    "nationality_name_composed": "Sino"
+                  }
+                ],
+                "description": "ExPace is a Chinese space rocket company based in Wuhan, Hubei, China. It is a wholly owned subsidiary of missileer China Aerospace Science and Industry Corporation (CASIC), a Chinese state-owned company, and serves as its commercial rocket division. ExPace is focused on small satellite launchers to low Earth orbit.",
+                "administrator": "CEO: Zhang Di",
+                "founding_year": 2016,
+                "launchers": "",
+                "spacecraft": "",
+                "parent": null,
+                "image": null,
+                "logo": null,
+                "social_logo": {
+                  "id": 57,
+                  "name": "[AUTO] ExPace - social_logo",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/expace_nation_20230608044150.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184756.png",
+                  "credit": null,
+                  "license": {
+                    "id": 1,
+                    "name": "Unknown",
+                    "priority": 9,
+                    "link": null
+                  },
+                  "single_use": true,
+                  "variants": []
+                },
+                "total_launch_count": 37,
+                "consecutive_successful_launches": 8,
+                "successful_launches": 33,
+                "failed_launches": 4,
+                "pending_launches": 0,
+                "consecutive_successful_landings": 0,
+                "successful_landings": 0,
+                "failed_landings": 0,
+                "attempted_landings": 0,
+                "successful_landings_spacecraft": 0,
+                "failed_landings_spacecraft": 0,
+                "attempted_landings_spacecraft": 0,
+                "successful_landings_payload": 0,
+                "failed_landings_payload": 0,
+                "attempted_landings_payload": 0,
+                "info_url": null,
+                "wiki_url": "https://en.wikipedia.org/wiki/ExPace",
+                "social_media_links": []
+              }
+            ],
+            "parent": null,
+            "description": "",
+            "active": true,
+            "maiden_flight": "2017-01-09",
+            "total_launch_count": 42,
+            "consecutive_successful_launches": 8,
+            "successful_launches": 38,
+            "failed_launches": 4,
+            "pending_launches": 0,
+            "attempted_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "consecutive_successful_landings": 0
+          }
+        ],
+        "full_name": "Kuaizhou 11",
+        "variant": "11",
+        "active": true,
+        "is_placeholder": false,
+        "manufacturer": {
+          "response_mode": "normal",
+          "id": 194,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/194/",
+          "name": "ExPace",
+          "abbrev": "EP",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          },
+          "featured": false,
+          "country": [
+            {
+              "id": 6,
+              "name": "China",
+              "alpha_2_code": "CN",
+              "alpha_3_code": "CHN",
+              "nationality_name": "Chinese",
+              "nationality_name_composed": "Sino"
+            }
+          ],
+          "description": "ExPace is a Chinese space rocket company based in Wuhan, Hubei, China. It is a wholly owned subsidiary of missileer China Aerospace Science and Industry Corporation (CASIC), a Chinese state-owned company, and serves as its commercial rocket division. ExPace is focused on small satellite launchers to low Earth orbit.",
+          "administrator": "CEO: Zhang Di",
+          "founding_year": 2016,
+          "launchers": "",
+          "spacecraft": "",
+          "parent": null,
+          "image": null,
+          "logo": null,
+          "social_logo": {
+            "id": 57,
+            "name": "[AUTO] ExPace - social_logo",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/expace_nation_20230608044150.png",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184756.png",
+            "credit": null,
+            "license": {
+              "id": 1,
+              "name": "Unknown",
+              "priority": 9,
+              "link": null
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "total_launch_count": 37,
+          "consecutive_successful_launches": 8,
+          "successful_launches": 33,
+          "failed_launches": 4,
+          "pending_launches": 0,
+          "consecutive_successful_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "attempted_landings": 0,
+          "successful_landings_spacecraft": 0,
+          "failed_landings_spacecraft": 0,
+          "attempted_landings_spacecraft": 0,
+          "successful_landings_payload": 0,
+          "failed_landings_payload": 0,
+          "attempted_landings_payload": 0,
+          "info_url": null,
+          "wiki_url": "https://en.wikipedia.org/wiki/ExPace",
+          "social_media_links": []
+        },
+        "program": [],
+        "reusable": false,
+        "image": {
+          "id": 2099,
+          "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+          "credit": "中国航天科工",
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": true,
+          "variants": []
+        },
+        "info_url": null,
+        "wiki_url": null,
+        "description": "The Kuaizhou-11 (KZ-11), is a planned Chinese commercial launch vehicle.\r\n\r\nReportedly, the payload is about 1000 kg for low earth orbit and 700 kg for a sun-synchronous orbit.\r\n\r\nThe three stage rocket is possibly based on the DF-31 missile. It consists of three solid-fueled stages. The principal diameter is 2.2 m and the launch weight is 78 tons. the first stage features four grid rudders. The vehicle is launched from a launch truck.",
+        "alias": "",
+        "min_stage": 3,
+        "max_stage": 3,
+        "length": null,
+        "diameter": 2.2,
+        "maiden_flight": "2020-07-10",
+        "launch_cost": null,
+        "launch_mass": 78.0,
+        "leo_capacity": 1000.0,
+        "gto_capacity": null,
+        "geo_capacity": null,
+        "sso_capacity": 700.0,
+        "to_thrust": null,
+        "apogee": null,
+        "total_launch_count": 8,
+        "consecutive_successful_launches": 7,
+        "successful_launches": 7,
+        "failed_launches": 1,
+        "pending_launches": 0,
+        "attempted_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "consecutive_successful_landings": 0,
+        "fastest_turnaround": "P76DT9H16M"
+      },
+      "launcher_stage": [],
+      "spacecraft_stage": [],
+      "payloads": []
+    },
+    "mission": {
+      "id": 7896,
+      "name": "DEAR-6 & DEAR-11",
+      "type": "Technology",
+      "description": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
+      "image": null,
+      "orbit": {
+        "id": 8,
+        "name": "Low Earth Orbit",
+        "abbrev": "LEO",
+        "celestial_body": {
+          "response_mode": "list",
+          "id": 1,
+          "name": "Earth"
+        }
+      },
+      "agencies": [],
+      "info_urls": [],
+      "vid_urls": []
+    },
+    "pad": {
+      "id": 21,
+      "url": "https://ll.thespacedevs.com/2.3.0/pads/21/",
+      "active": true,
+      "agencies": [],
+      "name": "Launch Area 95A",
+      "image": {
+        "id": 1329,
+        "name": "Ceres-1 liftoff from LA-95A (Jilin-1 High Resolution 03D-08, 51 to 54)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-1252025_image_20230703100031.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192423.jpeg",
+        "credit": "Galactic Energy",
+        "license": {
+          "id": 1,
+          "name": "Unknown",
+          "priority": 9,
+          "link": null
+        },
+        "single_use": false,
+        "variants": []
+      },
+      "description": "",
+      "info_url": null,
+      "wiki_url": "https://en.wikipedia.org/wiki/Jiuquan_Satellite_Launch_Center",
+      "map_url": "https://www.google.com/maps?q=40.969117,100.343333",
+      "latitude": 40.969117,
+      "longitude": 100.343333,
+      "country": {
+        "id": 6,
+        "name": "China",
+        "alpha_2_code": "CN",
+        "alpha_3_code": "CHN",
+        "nationality_name": "Chinese",
+        "nationality_name_composed": "Sino"
+      },
+      "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_21_20200803143253.jpg",
+      "total_launch_count": 71,
+      "orbital_launch_attempt_count": 71,
+      "fastest_turnaround": "P2DT1H47M",
+      "location": {
+        "response_mode": "normal",
+        "id": 17,
+        "url": "https://ll.thespacedevs.com/2.3.0/locations/17/",
+        "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "celestial_body": {
+          "response_mode": "normal",
+          "id": 1,
+          "name": "Earth",
+          "type": {
+            "id": 1,
+            "name": "Planet"
+          },
+          "diameter": 12742000.0,
+          "mass": 5.972168e+24,
+          "gravity": 9.80655,
+          "length_of_day": "1 00:00:00",
+          "atmosphere": true,
+          "image": {
+            "id": 2040,
+            "name": "Earth (Apollo 17)",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_20240402194304.jpeg",
+            "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/earth_2528apol_image_thumbnail_20240402194305.jpeg",
+            "credit": "NASA",
+            "license": {
+              "id": 4,
+              "name": "NASA Image and Media Guidelines",
+              "priority": 0,
+              "link": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+            },
+            "single_use": true,
+            "variants": []
+          },
+          "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+          "wiki_url": "https://en.wikipedia.org/wiki/Earth",
+          "total_attempted_launches": 7711,
+          "successful_launches": 7153,
+          "failed_launches": 558,
+          "total_attempted_landings": 1407,
+          "successful_landings": 1357,
+          "failed_landings": 50
+        },
+        "active": true,
+        "country": {
+          "id": 6,
+          "name": "China",
+          "alpha_2_code": "CN",
+          "alpha_3_code": "CHN",
+          "nationality_name": "Chinese",
+          "nationality_name_composed": "Sino"
+        },
+        "description": "Jiuquan Satellite Launch Center is a Chinese spaceport located between the Ejin, Alxa, Inner Mongolia and Hangtian Town, Jinta County, Jiuquan, Gansu Province. It is part of the Dongfeng Aerospace City (Base 10).",
+        "image": {
+          "id": 1374,
+          "name": "Long March 2F/G liftoff (Shenzhou 16)",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march_image_20240101085213.jpeg",
+          "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192548.jpeg",
+          "credit": "CMS",
+          "license": {
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
+          },
+          "single_use": false,
+          "variants": []
+        },
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_17_20200803142429.jpg",
+        "longitude": 100.291111,
+        "latitude": 40.958056,
+        "timezone_name": "Asia/Shanghai",
+        "total_launch_count": 308,
+        "total_landing_count": 3
+      }
+    },
+    "webcast_live": false,
+    "program": [],
+    "orbital_launch_attempt_count": 7456,
+    "location_launch_attempt_count": 305,
+    "pad_launch_attempt_count": 70,
+    "agency_launch_attempt_count": 36,
+    "orbital_launch_attempt_count_year": 283,
+    "location_launch_attempt_count_year": 32,
+    "pad_launch_attempt_count_year": 6,
+    "agency_launch_attempt_count_year": 4,
+    "flightclub_url": null,
+    "updates": [
+      {
+        "id": 16922,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Launch success.",
+        "info_url": "https://m.weibo.cn/detail/5371785763619331",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-12-02T15:19:00Z"
+      },
+      {
+        "id": 16891,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "NET December 2 per new NOTAMs.",
+        "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2845187#msg2845187",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-27T05:58:00Z"
+      },
+      {
+        "id": 16858,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Rescheduled for NET December 1 per new NOTAMs, TBC.",
+        "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2844385#msg2844385",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-24T10:47:00Z"
+      },
+      {
+        "id": 16751,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Delayed to November TBD with cancellation of NOTAMs.",
+        "info_url": "https://forum.nasaspaceflight.com/index.php?topic=60516.msg2840513#msg2840513",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-12T15:54:00Z"
+      },
+      {
+        "id": 16726,
+        "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+        "comment": "Added launch per NOTAMs; Payload and launch vehicle identities extremely uncertain; possible launch with AZSPACE DEAR series experiments-hoisting spacecraft.",
+        "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2839716#msg2839716",
+        "created_by": "Cosmic_Penguin",
+        "created_on": "2026-11-09T16:25:00Z"
+      }
+    ],
+    "info_urls": [],
+    "vid_urls": [],
+    "timeline": [],
+    "pad_turnaround": "P25DT12H19M",
+    "mission_patches": []
   }
 ]
